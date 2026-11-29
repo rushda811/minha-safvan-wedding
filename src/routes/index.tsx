@@ -485,16 +485,14 @@ function Reception() {
   </p>
 
   <div className="mt-6 space-y-3">
-    <div className="rounded-md border border-gold/40 bg-background/60 px-4 py-4">
-      <p className="font-serif text-xs uppercase tracking-[0.2em] text-gold-text">
-        Nikkah Ceremony
-      </p>
-      <p className="mt-2 font-script text-2xl text-rose sm:text-3xl">
-        9:00 AM – 10:00 AM
-      </p>
+    <p className="mt-2 font-script text-2xl text-rose sm:text-3xl">
+  9:00 AM – 10:00 AM
+</p>
+   <p className="mt-2 font-serif text-xl font-semibold text-gold-text sm:text-2xl">
+  9:00 AM – 10:00 AM
+</p>
     </div>
 
-    <div className="rounded-md border border-gold/40 bg-background/60 px-4 py-4">
       <p className="font-serif text-xs uppercase tracking-[0.2em] text-gold-text">
         Wedding
       </p>
