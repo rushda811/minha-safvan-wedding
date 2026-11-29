@@ -474,11 +474,8 @@ function Reception() {
       <Reveal>
         <CreamCard>
                     <p className="mt-4 font-script text-2xl text-rose sm:text-3xl">Wedding Info</p>
-<DateBlock time="Nikkah: 9:00 AM – 10:00 AM" />
-
-<Divider />
-
-<DateBlock time="Wedding: 11:00 AM" />          <Divider />
+          <DateBlock time="11:00 AM" />      
+          <Divider />
           <p className="foil-text font-script text-3xl leading-none sm:text-4xl">Countdown</p>
           <div className="mt-4 grid grid-cols-4 gap-2">
             {units.map(([l, v]) => (
