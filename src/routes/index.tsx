@@ -143,16 +143,16 @@ function Hero() {
 </div>
 
 {/* Names below the frame */}
-<div className="mt-5 text-center sm:mt-7">
-  <h2 className="rise font-script text-glow text-5xl leading-tight text-rose sm:text-7xl">
+<div className="name-haze mt-5 mx-auto w-fit text-center sm:mt-7">
+  <h2 className="rise font-script text-5xl leading-tight text-rose sm:text-7xl">
     Minha Fathima
   </h2>
 
-  <span className="rise my-1 block font-script text-glow text-3xl text-gold-text sm:text-5xl">
+  <span className="rise my-1 block font-script text-3xl text-gold-text sm:text-5xl">
     &amp;
   </span>
 
-  <h2 className="rise font-script text-glow text-5xl leading-tight text-rose sm:text-7xl">
+  <h2 className="rise font-script text-5xl leading-tight text-rose sm:text-7xl">
     Mohammed Safvan
   </h2>
 </div>
