@@ -299,38 +299,6 @@ we announce our wedding
   );
 }
 
-function WeddingQuoteCard() {
-  return (
-    <section className="px-4 py-8 sm:py-10">
-      <Reveal>
-        <CreamCard>
-          <Label>A Beautiful Beginning</Label>
-
-          <p className="mx-auto mt-6 max-w-md font-script text-3xl leading-relaxed text-rose sm:text-4xl">
-            Two hearts, two souls,
-            <br />
-            one beautiful journey.
-          </p>
-
-          <Divider />
-
-          <p className="mx-auto max-w-sm font-serif text-base italic leading-relaxed text-muted-foreground sm:text-lg">
-            May your love grow stronger with every passing day,
-            your home be filled with happiness,
-            and your journey together be blessed with endless peace.
-          </p>
-
-          <img
-            src={ring}
-            alt=""
-            className="mx-auto mt-6 h-16 w-16 object-contain sm:h-20 sm:w-20"
-          />
-        </CreamCard>
-      </Reveal>
-    </section>
-  );
-}
-
 function useCountdown() {
   const [now, setNow] = useState<number | null>(null);
 
@@ -646,7 +614,7 @@ function Index() {
           <div>
          <Hero />
 <Ceremony />
-<WeddingQuoteCard/>
+
 <Reception />
 <Footer />
           </div>
