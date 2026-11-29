@@ -474,7 +474,7 @@ function Reception() {
       <Reveal>
         <CreamCard>
                     <p className="mt-4 font-script text-2xl text-rose sm:text-3xl">Wedding Info</p>
-
+  
 <div className="mt-6 text-center">
   <p className="font-serif text-lg font-semibold uppercase tracking-[0.18em] text-gold-text sm:text-xl">
     Saturday
@@ -484,24 +484,27 @@ function Reception() {
     12 December 2026
   </p>
 
-  <div className="mt-6 space-y-3">
-    <p className="mt-2 font-script text-2xl text-rose sm:text-3xl">
-  9:00 AM – 10:00 AM
-</p>
-   <p className="mt-2 font-serif text-xl font-semibold text-gold-text sm:text-2xl">
-  9:00 AM – 10:00 AM
-</p>
+  <div className="mt-6 space-y-5">
+    <div>
+      <p className="font-serif text-xs uppercase tracking-[0.2em] text-gold-text">
+        Nikkah Ceremony
+      </p>
+      <p className="mt-2 font-serif text-xl font-semibold text-gold-text sm:text-2xl">
+        9:00 AM – 10:00 AM
+      </p>
     </div>
 
+    <div>
       <p className="font-serif text-xs uppercase tracking-[0.2em] text-gold-text">
         Wedding
       </p>
-      <p className="mt-2 font-script text-2xl text-rose sm:text-3xl">
+      <p className="mt-2 font-serif text-xl font-semibold text-gold-text sm:text-2xl">
         11:00 AM
       </p>
     </div>
   </div>
 </div>
+
           <Divider />
           <p className="foil-text font-script text-3xl leading-none sm:text-4xl">Countdown</p>
           <div className="mt-4 grid grid-cols-4 gap-2">
