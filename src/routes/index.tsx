@@ -56,14 +56,6 @@ export const Route = createFileRoute("/")({
         content: "Wedding portrait of Minha Fathima and Mohammed Safvan",
       },
       {
-        property: "og:image:width",
-        content: "1200",
-      },
-      {
-        property: "og:image:height",
-        content: "630",
-      },
-      {
         property: "og:url",
         content: "https://minha-safvan-wedding.vercel.app/",
       },
@@ -91,7 +83,7 @@ export const Route = createFileRoute("/")({
   component: Index,
 });
 
-const WEDDING = new Date("2026-12-19T18:00:00+03:00");const VENUE = "Four Seasons Kingdom Centre, Riyadh, Saudi Arabia";
+const WEDDING = new Date("2026-12-19T18:00:00+03:00");const VENUE = "Anaswara Auditorium, Kottakal";
 
 /* ---------- helpers ---------- */
 function Reveal({ children, className = "", delay = 0 }: { children: ReactNode; className?: string; delay?: number }) {
