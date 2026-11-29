@@ -49,7 +49,7 @@ export const Route = createFileRoute("/")({
 },
 {
   property: "og:image:type",
-  content: "image/png",
+  content: "image/webp",
 },
       {
         property: "og:image:alt",
@@ -104,6 +104,7 @@ function Reveal({ children, className = "", delay = 0 }: { children: ReactNode; 
     io.observe(el);
     return () => io.disconnect();
   }, []);
+
   return (
     <div ref={ref} className={`reveal ${shown ? "is-shown" : ""} ${className}`} style={{ transitionDelay: `${delay}s` }}>
       {children}
@@ -111,21 +112,51 @@ function Reveal({ children, className = "", delay = 0 }: { children: ReactNode; 
   );
 }
 
-function CreamCard({ children, flowers = true }: { children: ReactNode; flowers?: boolean | "bell" }) {  return (
+
+function CreamCard({
+  children,
+  flowers = true,
+}: {
+  children: ReactNode;
+  flowers?: boolean | "bell";
+}) {
+  return (
     <div className="relative mx-auto w-[min(92vw,560px)] overflow-hidden rounded-md bg-card px-8 py-10 text-center shadow-luxe sm:px-16 sm:py-14">
       <div className="pointer-events-none absolute inset-2 rounded-sm border border-gold/50" />
       <div className="pointer-events-none absolute inset-3.5 rounded-sm border border-gold/25" />
-{flowers === "bell" ? (
-  <>
-    <img src={bell} alt="" className="pointer-events-none absolute -left-[18%] top-1/2 w-[28%] -translate-y-1/2 sm:-left-[13%] sm:w-[30%]" />
-    <img src={bell} alt="" className="pointer-events-none absolute -right-[18%] top-1/2 w-[28%] -translate-y-1/2 sm:-right-[13%] sm:w-[30%]" />
-  </>
-) : flowers === true ? (
-  <>
-    <img src={flower} alt="" className="sway pointer-events-none absolute -left-[18%] top-1/2 w-[28%] -translate-y-1/2 sm:-left-[13%] sm:w-[30%]" />
-    <img src={flower} alt="" className="sway-r pointer-events-none absolute -right-[18%] top-1/2 w-[28%] -translate-y-1/2 sm:-right-[13%] sm:w-[30%]" />
-  </>
-) : null}
+
+      {flowers === "bell" ? (
+        <>
+          <img
+            src={bell}
+            alt=""
+            className="pointer-events-none absolute -left-[18%] top-1/2 w-[28%] -translate-y-1/2 sm:-left-[13%] sm:w-[30%]"
+          />
+          <img
+            src={bell}
+            alt=""
+            className="pointer-events-none absolute -right-[18%] top-1/2 w-[28%] -translate-y-1/2 sm:-right-[13%] sm:w-[30%]"
+          />
+        </>
+      ) : flowers === true ? (
+        <>
+          <img
+            src={flower}
+            alt=""
+            className="sway pointer-events-none absolute -left-[18%] top-1/2 w-[28%] -translate-y-1/2 sm:-left-[13%] sm:w-[30%]"
+          />
+          <img
+            src={flower}
+            alt=""
+            className="sway-r pointer-events-none absolute -right-[18%] top-1/2 w-[28%] -translate-y-1/2 sm:-right-[13%] sm:w-[30%]"
+          />
+        </>
+      ) : null}
+
+      <div className="relative">{children}</div>
+    </div>
+  );
+}
 
 const Divider = () => <div className="mx-auto my-6 h-px w-28 bg-gradient-to-r from-transparent via-gold to-transparent" />;
 const Label = ({ children }: { children: ReactNode }) => (
@@ -311,8 +342,8 @@ function Blessing() {
   return (
     <section className="px-4 py-10 sm:py-14">
       <Reveal>
-        <CreamCard>
-          <p
+<CreamCard flowers="bell">
+            <p
             dir="rtl"
             className="mt-7 font-serif text-3xl leading-[2.1] text-gold-text sm:text-4xl"
           >
