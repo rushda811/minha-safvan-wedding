@@ -486,7 +486,7 @@ function Reception() {
 
   <div className="mt-6 space-y-5">
     <div>
-      <p className="font-serif text-m uppercase tracking-[0.2em] text-gold-text">
+      <p className="font-serif text-l uppercase tracking-[0.2em] text-gold-text">
         Nikkah Ceremony
       </p>
       <p className="mt-2 font-serif text-xl font-semibold text-gold-text sm:text-2xl">
@@ -495,7 +495,7 @@ function Reception() {
     </div>
 
     <div>
-      <p className="font-serif text-m uppercase tracking-[0.2em] text-gold-text">
+      <p className="font-serif text-l uppercase tracking-[0.2em] text-gold-text">
         Wedding
       </p>
       <p className="mt-2 font-serif text-xl font-semibold text-gold-text sm:text-2xl">
