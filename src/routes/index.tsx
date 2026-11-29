@@ -299,35 +299,52 @@ we announce our wedding
   );
 }
 
+
 function BarakallahCard() {
   return (
-    <Section>
-      <Card className="relative overflow-hidden py-20 text-center sm:py-28">
-        <Flowers left={bell} right={bell}  />
+    <section className="px-4 py-14 sm:py-16">
+      <Reveal>
+        <CreamCard flowers={false}>
+          {/* Faded bells on both sides */}
+          <img
+            src={bell}
+            alt=""
+            className="pointer-events-none absolute left-0 top-1/2 w-14 -translate-y-1/2 opacity-40 object-contain sm:w-20"
+          />
 
-        <img
-          src={bird}
-          alt=""
-          className="mx-auto mb-5 h-16 w-16 object-contain sm:h-20 sm:w-20"
-        />
+          <img
+            src={bell}
+            alt=""
+            className="pointer-events-none absolute right-0 top-1/2 w-14 -translate-y-1/2 -scale-x-100 opacity-40 object-contain sm:w-20"
+          />
 
-        <p
-          className="font-arabic text-2xl leading-loose text-cocoa sm:text-3xl"
-          dir="rtl"
-        >
-          بَارَكَ اللهُ لَكُمَا وَبَارَكَ عَلَيْكُمَا وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ
-        </p>
+          {/* Bird */}
+          <img
+            src={bird}
+            alt=""
+            className="mx-auto mb-5 h-16 w-16 object-contain sm:h-20 sm:w-20"
+          />
 
-        <Divider />
+          {/* Arabic blessing */}
+          <p
+            className="font-arabic px-5 text-2xl leading-loose text-gold-text sm:px-8 sm:text-3xl"
+            dir="rtl"
+          >
+            بَارَكَ اللهُ لَكُمَا وَبَارَكَ عَلَيْكُمَا وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ
+          </p>
 
-        <p className="mx-auto max-w-md px-4 text-lg italic leading-relaxed text-cocoa">
-          "May Allah bless you both, shower His blessings upon you, and unite
-          you in goodness."
-        </p>
-      </Card>
-    </Section>
+          <Divider />
+
+          {/* English translation */}
+          <p className="mx-auto max-w-md px-4 font-serif text-base italic leading-relaxed text-muted-foreground sm:text-lg">
+            "May Allah bless you both, shower His blessings upon you, and unite you in goodness."
+          </p>
+        </CreamCard>
+      </Reveal>
+    </section>
   );
 }
+
 function useCountdown() {
   const [now, setNow] = useState<number | null>(null);
 
