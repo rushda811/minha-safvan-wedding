@@ -119,11 +119,26 @@ function Hero() {
       <div className="relative w-[min(90vw,440px)]">
         <img src={frame} alt="" className="w-full drop-shadow-2xl" />
         <div className="absolute inset-0 flex flex-col items-center justify-center px-6 text-center sm:px-10">
-          <p className="rise foil-text font-script text-4xl leading-none sm:text-6xl" style={{ animationDelay: "0.3s" }}>بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
-          <div className="rise mt-5 h-px w-24 bg-gradient-to-r from-transparent via-gold to-transparent sm:mt-6 sm:w-28" style={{ animationDelay: "0.6s" }} />
-          <h2 className="rise mt-6 font-script text-5xl leading-none text-rose sm:mt-8 sm:text-8xl" style={{ animationDelay: "0.9s" }}>Minha</h2>
-          <span className="rise my-2 font-script text-3xl text-gold-text sm:my-3 sm:text-5xl" style={{ animationDelay: "1.2s" }}>&</span>
-          <h2 className="rise font-script text-5xl leading-none text-rose sm:text-8xl" style={{ animationDelay: "1.5s" }}>Safvan</h2>
+<p
+  className="rise foil-text whitespace-nowrap font-script text-[clamp(13px,3.5vw,25px)] leading-none"
+  style={{
+    animationDelay: "0.3s",
+    direction: "rtl",
+  }}
+>
+  بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
+</p>          <div className="rise mt-5 h-px w-24 bg-gradient-to-r from-transparent via-gold to-transparent sm:mt-6 sm:w-28" style={{ animationDelay: "0.6s" }} />
+<h2 className="rise mt-6 font-script text-5xl leading-none text-rose sm:mt-8 sm:text-7xl">
+  Minha
+</h2>
+
+<span className="rise my-2 font-script text-3xl text-gold-text sm:my-3 sm:text-5xl">
+  &
+</span>
+
+<h2 className="rise font-script text-5xl leading-none text-rose sm:text-7xl">
+  Safvan
+</h2>
         </div>
       </div>
     </section>
