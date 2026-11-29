@@ -124,21 +124,13 @@ function Hero() {
     <section className="hero-in relative flex min-h-[100svh] flex-col items-center justify-center px-4 py-10">
 
       {/* Frame with couple image */}
-      <div className="relative w-[min(90vw,440px)]">
-        <img
-          src={frame}
-          alt=""
-          className="w-full drop-shadow-2xl"
-        />
-
-        <div className="absolute inset-0 flex items-center justify-center px-[13%] py-[12%]">
-          <img
-            src={couple}
-            alt="Minha Fathima and Mohammed Safvan"
-            className="h-full w-full object-contain"
-          />
-        </div>
-      </div>
+<div className="w-[min(90vw,440px)]">
+  <img
+    src={couple}
+    alt="Minha Fathima and Mohammed Safvan"
+    className="block h-auto w-full object-contain drop-shadow-2xl"
+  />
+</div>
 
       {/* Names below the frame */}
       <div className="mt-5 text-center sm:mt-7">
