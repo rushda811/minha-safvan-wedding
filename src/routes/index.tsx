@@ -476,9 +476,9 @@ function Reception() {
                      <p className="mt-4 font-script text-2xl text-rose sm:text-3xl">Wedding Info</p>
 
 <div className="mt-6 text-center">
-  <p className="font-serif text-lg font-semibold uppercase tracking-[0.18em] text-gold-text sm:text-xl">
-    Saturday
-  </p>
+<p className="mb-3 font-serif text-lg font-semibold uppercase tracking-[0.18em] text-gold-text sm:text-xl">
+  Saturday
+</p>
 
   <p className="mt-1 font-script text-4xl text-rose sm:text-5xl">
     12 . December . 2026
