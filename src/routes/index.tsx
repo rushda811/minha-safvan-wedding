@@ -334,6 +334,12 @@ function Blessing() {
   return (
     <section className="px-4 py-10 sm:py-14">
       <Reveal>
+                         <img
+    src={bird}
+    alt="Decorative bird"
+    className="rise mb-3 h-16 w-16 object-contain sm:h-20 sm:w-20"
+    style={{ animationDelay: ".4s" }}
+  />
 <CreamCard flowers="bell">
             <p
             dir="rtl"
