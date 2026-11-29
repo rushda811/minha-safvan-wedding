@@ -126,11 +126,11 @@ function Hero() {
       <div className="relative w-[min(90vw,440px)]">
         <img src={frame} alt="" className="w-full drop-shadow-2xl" />
         <div className="absolute inset-0 flex flex-col items-center justify-center px-6 text-center sm:px-10">
-          <p className="rise foil-text font-script text-4xl leading-none sm:text-6xl" style={{ animationDelay: "0.3s" }}>Save The Date</p>
+          <p className="rise foil-text font-script text-4xl leading-none sm:text-6xl" style={{ animationDelay: "0.3s" }}>بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
           <div className="rise mt-5 h-px w-24 bg-gradient-to-r from-transparent via-gold to-transparent sm:mt-6 sm:w-28" style={{ animationDelay: "0.6s" }} />
-          <h2 className="rise mt-6 font-script text-5xl leading-none text-rose sm:mt-8 sm:text-8xl" style={{ animationDelay: "0.9s" }}>Minha Fathima</h2>
+          <h2 className="rise mt-6 font-script text-5xl leading-none text-rose sm:mt-8 sm:text-8xl" style={{ animationDelay: "0.9s" }}>Minha</h2>
           <span className="rise my-2 font-script text-3xl text-gold-text sm:my-3 sm:text-5xl" style={{ animationDelay: "1.2s" }}>&</span>
-          <h2 className="rise font-script text-5xl leading-none text-rose sm:text-8xl" style={{ animationDelay: "1.5s" }}>Mohammed Safvan</h2>
+          <h2 className="rise font-script text-5xl leading-none text-rose sm:text-8xl" style={{ animationDelay: "1.5s" }}>Safvan</h2>
         </div>
       </div>
     </section>
@@ -144,21 +144,14 @@ function Ceremony() {
         <CreamCard>
           <Label>Ceremony Info</Label>
           <div className="mt-6 grid grid-cols-2 gap-3 font-serif text-xs text-muted-foreground sm:mt-8 sm:gap-4 sm:text-sm">
-            <div><p className="text-gold-text">Mr. &amp; Mrs.</p><p>Minha Fathima Al Qahtani</p><p>Mohammed Safvan Al Qahtani</p></div>
-            <div><p className="text-gold-text">Mr. &amp; Mrs.</p><p>Minha Fathima Al Harbi</p><p>Mohammed Safvan Al Harbi</p></div>
+            <div><p className="text-gold-text">Mr. &amp; Mrs.</p><p>Minha Fathima</p><p>Mohammed Safvan</p></div>
+            <div><p className="text-gold-text">Mr. &amp; Mrs.</p><p>Minha Fathima </p><p>Mohammed Safvan</p></div>
           </div>
           <p className="mt-6 font-script text-2xl leading-snug text-gold-text sm:mt-8 sm:text-3xl">With hearts full of happiness<br />we announce our wedding</p>
-          <h3 className="mt-5 font-script text-3xl leading-none text-rose sm:mt-6 sm:text-5xl">Minha Fathima Al Qahtani</h3>
+          <h3 className="mt-5 font-script text-3xl leading-none text-rose sm:mt-6 sm:text-5xl">Minha Fathima</h3>
           <p className="font-script text-2xl text-gold-text sm:text-3xl">&</p>
-          <h3 className="font-script text-3xl leading-none text-rose sm:text-5xl">Mohammed Safvan Al Harbi</h3>
+          <h3 className="font-script text-3xl leading-none text-rose sm:text-5xl">Mohammed Safvan</h3>     
           <Divider />
-          <Label>Katb Al-Kitab</Label>
-          <p className="mt-2 font-script text-2xl text-rose sm:text-3xl">Al Faisaliah Ballroom</p>
-          <DateBlock time="18:00" />
-          <Divider />
-          <Label>Walima</Label>
-          <p className="mt-2 font-script text-2xl text-rose sm:text-3xl">Four Seasons Kingdom Centre</p>
-          <DateBlock time="19:30" />
         </CreamCard>
       </Reveal>
     </section>
@@ -171,101 +164,6 @@ const PHOTOS = [
   { src: gTable, cap: "The Reception Table" },
   { src: gCoffee, cap: "Dates & Arabic Coffee" },
 ];
-
-function Gallery() {
-  const trackRef = useRef<HTMLDivElement>(null);
-  const idxRef = useRef(0);
-  const [idx, setIdx] = useState(0);
-  const [paused, setPaused] = useState(false);
-  const n = PHOTOS.length;
-
-  const cards = () => Array.from(trackRef.current?.querySelectorAll<HTMLElement>("[data-photo]") ?? []);
-
-  const scrollToIndex = (i: number) => {
-    const el = trackRef.current;
-    const c = cards()[Math.max(0, Math.min(n - 1, i))];
-    if (!el || !c) return;
-    el.scrollTo({ left: c.offsetLeft - (el.clientWidth - c.offsetWidth) / 2, behavior: "smooth" });
-  };
-
-  const step = (d: number) => {
-    setPaused(true);
-    scrollToIndex(idxRef.current + d);
-  };
-
-  const onScroll = () => {
-    const el = trackRef.current;
-    if (!el) return;
-    const center = el.scrollLeft + el.clientWidth / 2;
-    let best = 0;
-    let bd = Infinity;
-    cards().forEach((c, i) => {
-      const d = Math.abs(c.offsetLeft + c.offsetWidth / 2 - center);
-      if (d < bd) { bd = d; best = i; }
-    });
-    idxRef.current = best;
-    setIdx(best);
-  };
-
-  useEffect(() => {
-    if (paused) return;
-    const t = setInterval(() => scrollToIndex(idxRef.current + 1 >= n ? 0 : idxRef.current + 1), 4500);
-    return () => clearInterval(t);
-  }, [paused, n]);
-
-  return (
-    <section className="py-14 sm:py-16">
-      <SectionTitle kicker="Gallery" title="Our Moments" sub="A little glimpse of the day ahead" />
-      <div className="relative mt-8">
-        <div
-          ref={trackRef}
-          onScroll={onScroll}
-          onPointerDown={() => setPaused(true)}
-          onWheel={() => setPaused(true)}
-          className="no-scrollbar flex snap-x snap-mandatory gap-5 overflow-x-auto scroll-smooth py-2 sm:gap-6"
-          style={{
-            paddingInline: "max(14vw, calc((100vw - 320px) / 2))",
-            WebkitMaskImage: "linear-gradient(to right, transparent 0%, #000 11%, #000 89%, transparent 100%)",
-            maskImage: "linear-gradient(to right, transparent 0%, #000 11%, #000 89%, transparent 100%)",
-          }}
-        >
-          {PHOTOS.map((p, i) => (
-            <figure
-              key={p.cap}
-              data-photo
-              className={`shrink-0 snap-center transition-all duration-700 ease-[cubic-bezier(.2,.8,.2,1)] ${idx === i ? "scale-100 opacity-100" : "scale-[0.9] opacity-60"}`}
-              style={{ width: "min(72vw, 320px)" }}
-            >
-              <div className="relative overflow-hidden rounded-md border-[6px] border-card bg-card shadow-luxe">
-                <div className="aspect-[4/5] w-full overflow-hidden">
-                  <img src={p.src} alt={p.cap} loading="lazy" className="h-full w-full object-cover transition-transform duration-[2500ms] hover:scale-110" />
-                </div>
-                <figcaption className="px-2 pb-3 pt-2 text-center">
-                  <div className="mx-auto mb-1.5 h-px w-12 bg-gradient-to-r from-transparent via-gold to-transparent" />
-                  <p className="font-script text-2xl leading-none text-rose sm:text-3xl">{p.cap}</p>
-                </figcaption>
-                <div className="pointer-events-none absolute inset-0 ring-1 ring-inset ring-gold/30" />
-              </div>
-            </figure>
-          ))}
-        </div>
-
-        <button onClick={() => step(-1)} aria-label="Previous photo" className="btn-gold absolute left-1 top-1/2 z-20 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full text-primary-foreground sm:left-4 sm:h-12 sm:w-12">
-          <ChevronLeft className="h-5 w-5" />
-        </button>
-        <button onClick={() => step(1)} aria-label="Next photo" className="btn-gold absolute right-1 top-1/2 z-20 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full text-primary-foreground sm:right-4 sm:h-12 sm:w-12">
-          <ChevronRight className="h-5 w-5" />
-        </button>
-      </div>
-
-      <div className="mt-5 flex justify-center gap-2">
-        {PHOTOS.map((p, i) => (
-          <button key={p.cap} onClick={() => { setPaused(true); scrollToIndex(i); }} aria-label={`Show ${p.cap}`} className={`h-2 rounded-full transition-all duration-500 ${idx === i ? "w-8 btn-gold" : "w-2 bg-gold/30 hover:bg-gold/60"}`} />
-        ))}
-      </div>
-    </section>
-  );
-}
 
 function useCountdown() {
   const [now, setNow] = useState<number | null>(null);
@@ -318,7 +216,6 @@ function Reception() {
           <p className="mt-4 font-script text-2xl text-rose sm:text-3xl">The reception will take place at:</p>
           <DateBlock time="18:00" />
           <div className="mt-6 flex justify-center gap-6 font-serif text-sm text-muted-foreground sm:gap-10">
-            <div><p className="font-script text-xl text-rose sm:text-2xl">Welcome</p>17:00</div>
             <div><p className="font-script text-xl text-rose sm:text-2xl">Reception</p>19:30</div>
           </div>
           <Divider />
@@ -332,23 +229,12 @@ function Reception() {
             ))}
           </div>
           <MiniCalendar />
-          <div className="mt-6 flex flex-wrap justify-center gap-3">
-            <a href={gcal} target="_blank" rel="noreferrer" className="btn-gold inline-flex items-center gap-2 rounded-full px-5 py-2.5 font-serif text-[10px] uppercase tracking-[0.2em] text-primary-foreground sm:text-xs sm:tracking-[0.25em]"><CalendarPlus className="h-4 w-4" />Add to Calendar</a>
-            <button onClick={downloadIcs} className="rounded-full border border-gold px-5 py-2.5 font-serif text-[10px] uppercase tracking-[0.2em] text-gold-text transition-colors hover:bg-gold/10 sm:text-xs sm:tracking-[0.25em]">Apple / Outlook</button>
-          </div>
           <Divider />
           <Label>Wedding Reception Venue</Label>
           <p className="mt-3 font-script text-3xl leading-none text-rose sm:text-4xl">Four Seasons Kingdom Centre</p>
           <p className="mt-1 font-serif text-sm text-muted-foreground sm:text-base">Riyadh, Saudi Arabia</p>
           <a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(VENUE)}`} target="_blank" rel="noreferrer" className="btn-gold mt-5 inline-flex items-center gap-2 rounded-full px-6 py-2.5 font-serif text-[10px] uppercase tracking-[0.2em] text-primary-foreground sm:text-xs sm:tracking-[0.25em]"><MapPin className="h-4 w-4" />Get Directions</a>
           <Divider />
-          <Label>Dress Code</Label>
-          <p className="mt-2 font-script text-3xl leading-none text-rose sm:text-4xl">Party Attire</p>
-          <div className="mt-5 flex justify-center gap-3 sm:gap-4">
-            {["var(--blush)", "var(--gold-soft)", "var(--sage)"].map((c) => (
-              <span key={c} className="h-10 w-10 rounded-full border-4 border-card shadow-luxe ring-1 ring-gold/50 sm:h-12 sm:w-12" style={{ background: c }} />
-            ))}
-          </div>
         </CreamCard>
       </Reveal>
     </section>
@@ -365,33 +251,6 @@ const SCHEDULE = [
   ["23:30", "Sweets and farewell", ring],
 ] as const;
 
-function Schedule() {
-  return (
-    <section className="px-4 py-14 sm:py-16">
-      <Reveal>
-        <CreamCard>
-          <img src={bird} alt="" className="float-soft mx-auto mb-2 w-20 sm:w-24" />
-          <Label>Wedding Day Schedule</Label>
-          <div className="relative mt-8 text-left sm:mt-10">
-            <div className="absolute left-1/2 top-0 h-full w-px -translate-x-1/2 bg-gradient-to-b from-transparent via-gold to-transparent" />
-            {SCHEDULE.map(([t, e, img], i) => (
-              <Reveal key={t} delay={i * 0.08} className="relative mb-6 grid grid-cols-2 items-center gap-3 sm:mb-8 sm:gap-8">
-                <div className={i % 2 ? "order-2 text-left" : "text-right"}>
-                  <p className="font-script text-2xl leading-none text-rose sm:text-3xl">{t}</p>
-                  <p className="mt-1 font-serif text-xs leading-snug text-muted-foreground sm:text-sm">{e}</p>
-                </div>
-                <div className={`flex ${i % 2 ? "order-1 justify-end" : "justify-start"}`}>
-                  <img src={img} alt="" className="h-12 w-12 object-contain sm:h-16 sm:w-16" />
-                </div>
-                <span className="absolute left-1/2 top-1/2 h-2.5 w-2.5 -translate-x-1/2 -translate-y-1/2 rounded-full btn-gold sm:h-3 sm:w-3" />
-              </Reveal>
-            ))}
-          </div>
-        </CreamCard>
-      </Reveal>
-    </section>
-  );
-}
 
 type Wish = { id: string; name: string; message: string; created_at: string };
 
@@ -445,39 +304,40 @@ function Wishes() {
   );
 }
 
+
 function Footer() {
   return (
-    <footer className="px-4 pb-28 pt-4 text-center">
+    <footer className="px-4 pb-28 pt-8 text-center">
       <Reveal>
-        <div className="plaque relative mx-auto w-[min(92vw,430px)] overflow-hidden rounded-md px-6 py-8">
-          <div className="pointer-events-none absolute inset-2 rounded-sm border border-gold/45" />
-          <div className="relative">
-           
-    <div className="mx-auto h-px w-48 rule-gold sm:w-72" />
+        <div className="relative mx-auto w-full max-w-[430px] px-6 py-8">
+          <div className="mx-auto h-px w-48 rule-gold sm:w-72" />
 
-    <div className="mt-10 flex flex-col items-center text-center px-5">
-      <span className="font-serif text-xs font-bold uppercase tracking-[0.28em] text-gold-deep sm:text-sm">
-        Crafted by
-      </span>
+          <div className="mt-10 flex flex-col items-center text-center">
+            <span className="font-serif text-xs font-bold uppercase tracking-[0.28em] text-gold-deep sm:text-sm">
+              Crafted by
+            </span>
 
-      <span
-        className="mt-3 font-script text-5xl leading-[1.15] text-gold sm:text-6xl"
-        style={{
-          animation: "gold-sheen 9s ease-in-out infinite",
-        }}
-      >
-        Aurelle Vows
-      </span>
+            <span
+              className="mt-3 font-script text-5xl leading-[1.15] text-gold sm:text-6xl"
+              style={{
+                animation: "gold-sheen 9s ease-in-out infinite",
+              }}
+            >
+              Aurelle Vows
+            </span>
 
-<span className="mt-3 font-serif text-xs font-semibold uppercase tracking-[0.2em] text-ink/80 sm:text-sm">        Bespoke Wedding Invitations
-      </span>
-    </div>
+            <span className="mt-3 font-serif text-xs font-semibold uppercase tracking-[0.2em] text-ink/80 sm:text-sm">
+              Bespoke Wedding Invitations
+            </span>
           </div>
+
+          <div className="mx-auto mt-8 h-px w-48 rule-gold sm:w-72" />
         </div>
       </Reveal>
     </footer>
   );
 }
+
 
 /* ---------- page ---------- */
 function Index() {
