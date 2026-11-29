@@ -301,7 +301,7 @@ function BarakallahCard() {
   return (
     <section className="px-4 py-8 sm:py-10">
       <Reveal>
-        <CreamCard>
+        <CreamCard flowers={false}>
           {/* Bird in the center */}
           <img
             src={bird}
