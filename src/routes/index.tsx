@@ -39,10 +39,26 @@ export const Route = createFileRoute("/")({
         content:
           "Two hearts, one beautiful beginning. Join us as we celebrate the wedding of Minha Fathima and Mohammed Safvan on 19 December 2026.",
       },
-      {
-        property: "og:image",
-        content: "https://minha-safvan-wedding.vercel.app/wedding-preview.png",
-      },
+  {
+  property: "og:image",
+  content: "https://minha-safvan-wedding.vercel.app/wedding-preview.png?v=2",
+},
+{
+  property: "og:image:secure_url",
+  content: "https://minha-safvan-wedding.vercel.app/wedding-preview.png?v=2",
+},
+{
+  property: "og:image:type",
+  content: "image/png",
+},
+{
+  property: "og:image:width",
+  content: "1200",
+},
+{
+  property: "og:image:height",
+  content: "630",
+},
       {
         property: "og:image:alt",
         content: "Wedding portrait of Minha Fathima and Mohammed Safvan",
