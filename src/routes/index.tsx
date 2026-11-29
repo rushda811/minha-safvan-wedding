@@ -164,7 +164,7 @@ function Ceremony() {
     <section className="px-4 py-14 sm:py-16">
       <Reveal>
         <CreamCard>
-          <Label>Ceremony Info</Label>
+                    <p className="mt-4 font-script text-2xl text-rose sm:text-3xl">Ceremony Info</p>
 
           {/* Parents */}
           <div className="mt-7 grid grid-cols-2 gap-4 font-serif text-sm text-muted-foreground sm:mt-8 sm:gap-6 sm:text-base">
@@ -208,8 +208,7 @@ function Ceremony() {
 
           <p className="mt-6 font-script text-2xl leading-snug text-gold-text sm:mt-8 sm:text-3xl">
             With hearts full of happiness
-            <br />
-            we announce our wedding
+we announce our wedding
           </p>
 
           <h3 className="mt-5 font-script text-3xl leading-none text-rose sm:mt-6 sm:text-5xl">
@@ -324,7 +323,6 @@ function Reception() {
       <Reveal>
         <CreamCard>
                     <p className="mt-4 font-script text-2xl text-rose sm:text-3xl">Reception Info</p>
-          <Label>The reception will take place at:</Label>
           <DateBlock time="18:00" />      
           <Divider />
           <p className="foil-text font-script text-3xl leading-none sm:text-4xl">Countdown</p>
@@ -338,9 +336,11 @@ function Reception() {
           </div>
           <MiniCalendar />
           <Divider />
-          <Label>Wedding Reception Venue</Label>
-          <p className="mt-3 font-script text-3xl leading-none text-rose sm:text-4xl">Four Seasons Kingdom Centre</p>
-          <p className="mt-1 font-serif text-sm text-muted-foreground sm:text-base">Riyadh, Saudi Arabia</p>
+                    <p className="mt-4 font-script text-2xl text-rose sm:text-3xl">Wedding Reception Venue
+
+</p>
+          <p className="mt-3 font-script text-3xl leading-none text-rose sm:text-4xl">Anaswara Auditorium, Kottakal</p>
+
           {/* Venue Map */}
 <div className="mt-5 overflow-hidden rounded-xl border border-gold/40 shadow-sm">
   <iframe
