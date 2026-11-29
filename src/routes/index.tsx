@@ -523,14 +523,13 @@ function Index() {
 <img
   src={flower}
   alt=""
-  className="pointer-events-none absolute left-0 top-1/2 w-[30%] -translate-y-1/2"
-  style={{ transform: "translateY(-50%)" }}
+  className="pointer-events-none absolute left-[-10%] top-[56%] w-[30%] -translate-y-1/2"
 />
 
 <img
   src={flower}
   alt=""
-  className="pointer-events-none absolute right-0 top-1/2 w-[30%] -translate-y-1/2"
+  className="pointer-events-none absolute right-[-10%] top-[56%] w-[30%] -translate-y-1/2"
   style={{ transform: "translateY(-50%) scaleX(-1)" }}
 />
                 <div className="relative flex h-full flex-col items-center justify-center px-6 text-center sm:px-16">
