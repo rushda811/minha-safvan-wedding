@@ -16,9 +16,9 @@ import gCoffee from "@/assets/gallery_coffee.jpg";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Abdullah & Reem — Wedding Invitation" },
+      { title: "Minha Fathima & Mohammed Safvan — Wedding Invitation" },
       { name: "description", content: "Join us on Tuesday, 23 February 2027 at the Four Seasons Kingdom Centre, Riyadh." },
-      { property: "og:title", content: "Abdullah & Reem — Wedding Invitation" },
+      { property: "og:title", content: "Minha Fathima & Mohammed Safvan — Wedding Invitation" },
       { property: "og:description", content: "Save the date: 23 February 2027, Riyadh." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -128,9 +128,9 @@ function Hero() {
         <div className="absolute inset-0 flex flex-col items-center justify-center px-6 text-center sm:px-10">
           <p className="rise foil-text font-script text-4xl leading-none sm:text-6xl" style={{ animationDelay: "0.3s" }}>Save The Date</p>
           <div className="rise mt-5 h-px w-24 bg-gradient-to-r from-transparent via-gold to-transparent sm:mt-6 sm:w-28" style={{ animationDelay: "0.6s" }} />
-          <h2 className="rise mt-6 font-script text-5xl leading-none text-rose sm:mt-8 sm:text-8xl" style={{ animationDelay: "0.9s" }}>Abdullah</h2>
+          <h2 className="rise mt-6 font-script text-5xl leading-none text-rose sm:mt-8 sm:text-8xl" style={{ animationDelay: "0.9s" }}>Minha Fathima</h2>
           <span className="rise my-2 font-script text-3xl text-gold-text sm:my-3 sm:text-5xl" style={{ animationDelay: "1.2s" }}>&</span>
-          <h2 className="rise font-script text-5xl leading-none text-rose sm:text-8xl" style={{ animationDelay: "1.5s" }}>Reem</h2>
+          <h2 className="rise font-script text-5xl leading-none text-rose sm:text-8xl" style={{ animationDelay: "1.5s" }}>Mohammed Safvan</h2>
         </div>
       </div>
     </section>
@@ -144,13 +144,13 @@ function Ceremony() {
         <CreamCard>
           <Label>Ceremony Info</Label>
           <div className="mt-6 grid grid-cols-2 gap-3 font-serif text-xs text-muted-foreground sm:mt-8 sm:gap-4 sm:text-sm">
-            <div><p className="text-gold-text">Mr. &amp; Mrs.</p><p>Abdullah Al Qahtani</p><p>Reem Al Qahtani</p></div>
-            <div><p className="text-gold-text">Mr. &amp; Mrs.</p><p>Abdullah Al Harbi</p><p>Reem Al Harbi</p></div>
+            <div><p className="text-gold-text">Mr. &amp; Mrs.</p><p>Minha Fathima Al Qahtani</p><p>Mohammed Safvan Al Qahtani</p></div>
+            <div><p className="text-gold-text">Mr. &amp; Mrs.</p><p>Minha Fathima Al Harbi</p><p>Mohammed Safvan Al Harbi</p></div>
           </div>
           <p className="mt-6 font-script text-2xl leading-snug text-gold-text sm:mt-8 sm:text-3xl">With hearts full of happiness<br />we announce our wedding</p>
-          <h3 className="mt-5 font-script text-3xl leading-none text-rose sm:mt-6 sm:text-5xl">Abdullah Al Qahtani</h3>
+          <h3 className="mt-5 font-script text-3xl leading-none text-rose sm:mt-6 sm:text-5xl">Minha Fathima Al Qahtani</h3>
           <p className="font-script text-2xl text-gold-text sm:text-3xl">&</p>
-          <h3 className="font-script text-3xl leading-none text-rose sm:text-5xl">Reem Al Harbi</h3>
+          <h3 className="font-script text-3xl leading-none text-rose sm:text-5xl">Mohammed Safvan Al Harbi</h3>
           <Divider />
           <Label>Katb Al-Kitab</Label>
           <p className="mt-2 font-script text-2xl text-rose sm:text-3xl">Al Faisaliah Ballroom</p>
@@ -299,17 +299,17 @@ function MiniCalendar() {
 }
 
 function downloadIcs() {
-  const ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//AbdullahReem//Wedding//EN", "BEGIN:VEVENT", "UID:abdullah-reem-20270223@wedding", "DTSTAMP:20261109T000000Z", "DTSTART:20270223T150000Z", "DTEND:20270223T203000Z", "SUMMARY:Wedding of Abdullah & Reem", `LOCATION:${VENUE}`, "END:VEVENT", "END:VCALENDAR"].join("\r\n");
+  const ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Minha FathimaMohammed Safvan//Wedding//EN", "BEGIN:VEVENT", "UID:Minha Fathima-Mohammed Safvan-20270223@wedding", "DTSTAMP:20261109T000000Z", "DTSTART:20270223T150000Z", "DTEND:20270223T203000Z", "SUMMARY:Wedding of Minha Fathima & Mohammed Safvan", `LOCATION:${VENUE}`, "END:VEVENT", "END:VCALENDAR"].join("\r\n");
   const a = document.createElement("a");
   a.href = URL.createObjectURL(new Blob([ics], { type: "text/calendar" }));
-  a.download = "abdullah-reem-wedding.ics";
+  a.download = "Minha Fathima-Mohammed Safvan-wedding.ics";
   a.click();
 }
 
 function Reception() {
   const c = useCountdown();
   const units = [["Days", c.d], ["Hours", c.h], ["Min", c.m], ["Sec", c.s]] as const;
-  const gcal = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent("Wedding of Abdullah & Reem")}&dates=20270223T150000Z/20270223T203000Z&location=${encodeURIComponent(VENUE)}`;
+  const gcal = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent("Wedding of Minha Fathima & Mohammed Safvan")}&dates=20270223T150000Z/20270223T203000Z&location=${encodeURIComponent(VENUE)}`;
   return (
     <section className="px-4 py-14 sm:py-16">
       <Reveal>
@@ -426,7 +426,7 @@ function Wishes() {
           <p className="mt-3 font-script text-3xl leading-none text-rose sm:text-4xl">Leave your blessings</p>
           <form onSubmit={submit} className="mt-6 space-y-3 text-left font-serif">
             <input value={name} onChange={(e) => setName(e.target.value)} maxLength={60} placeholder="Your name" className="w-full rounded-md border border-gold/40 bg-background/70 px-4 py-3 text-sm outline-none transition focus:border-gold focus:ring-2 focus:ring-gold/20" />
-            <textarea value={message} onChange={(e) => setMessage(e.target.value)} maxLength={500} rows={3} placeholder="Write your wish for Abdullah & Reem…" className="w-full resize-none rounded-md border border-gold/40 bg-background/70 px-4 py-3 text-sm outline-none transition focus:border-gold focus:ring-2 focus:ring-gold/20" />
+            <textarea value={message} onChange={(e) => setMessage(e.target.value)} maxLength={500} rows={3} placeholder="Write your wish for Minha Fathima & Mohammed Safvan…" className="w-full resize-none rounded-md border border-gold/40 bg-background/70 px-4 py-3 text-sm outline-none transition focus:border-gold focus:ring-2 focus:ring-gold/20" />
             {err && <p className="text-sm text-destructive">{err}</p>}
             <button disabled={busy} className="btn-gold w-full rounded-full py-3 text-[10px] uppercase tracking-[0.25em] text-primary-foreground disabled:opacity-60 sm:text-xs sm:tracking-[0.3em]">{busy ? "Sending…" : "Send Wish"}</button>
           </form>
