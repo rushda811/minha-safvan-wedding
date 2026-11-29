@@ -41,11 +41,11 @@ export const Route = createFileRoute("/")({
       },
   {
   property: "og:image",
-  content: "https://minha-safvan-wedding.vercel.app/wedding-preview.png?v=2",
+  content: "https://minha-safvan-wedding.vercel.app/wedding-preview.webp?v=2",
 },
 {
   property: "og:image:secure_url",
-  content: "https://minha-safvan-wedding.vercel.app/wedding-preview.png?v=2",
+  content: "https://minha-safvan-wedding.vercel.app/wedding-preview.webp?v=2",
 },
 {
   property: "og:image:type",
@@ -84,7 +84,7 @@ export const Route = createFileRoute("/")({
       },
       {
         name: "twitter:image",
-        content: "https://minha-safvan-wedding.vercel.app/wedding-preview.png",
+        content: "https://minha-safvan-wedding.vercel.app/wedding-preview.webp",
       },
     ],
   }),
@@ -311,7 +311,7 @@ function Blessing() {
   return (
     <section className="px-4 py-10 sm:py-14">
       <Reveal>
-        <CreamCard flowers="bell">
+        <CreamCard>
           <p
             dir="rtl"
             className="mt-7 font-serif text-3xl leading-[2.1] text-gold-text sm:text-4xl"
