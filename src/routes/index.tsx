@@ -511,8 +511,8 @@ function Index() {
             <div className="card-in relative aspect-[4/5.4] w-[min(92vw,420px)] overflow-hidden rounded-md bg-card shadow-luxe">
               <div className="absolute inset-2 rounded-sm border border-gold/50" />
               <div className="absolute inset-3.5 rounded-sm border border-gold/25" />
-              <img src={flower} alt="" className="sway pointer-events-none absolute -left-[20%] top-1/2 w-[30%] -translate-y-1/2" />
-              <img src={flower} alt="" className="sway-r pointer-events-none absolute -right-[20%] top-1/2 w-[30%] -translate-y-1/2" />
+              <img src={flower} alt="" className="sway pointer-events-none absolute -left-[10%] top-1/2 w-[30%] -translate-y-1/2"/>
+              <img src={flower} alt="" className="sway-r pointer-events-none absolute -right-[10%] top-1/2 w-[30%] -translate-y-1/2" />
               <div className="relative flex h-full flex-col items-center justify-center px-6 text-center sm:px-16">
                 <h3 className="rise font-serif text-[10px] uppercase tracking-[0.25em] text-muted-foreground sm:text-[11px] sm:tracking-[0.35em]" style={{ animationDelay: ".6s" }}>Together with their families</h3>
                 <h1 className="rise mt-4 font-script text-5xl leading-none text-rose sm:mt-5 sm:text-6xl" style={{ animationDelay: ".9s" }}>Minha</h1>
