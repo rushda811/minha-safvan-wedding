@@ -215,6 +215,14 @@ function Ceremony() {
             Mohammed Safvan
           </h3>
 
+       
+          {/* Ring image */}
+          <img
+            src={ring}
+            alt="Wedding rings"
+            className="mx-auto mt-5 h-20 w-20 object-contain sm:mt-6 sm:h-24 sm:w-24"
+          />
+
           <Divider />
         </CreamCard>
       </Reveal>
