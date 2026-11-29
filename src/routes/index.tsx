@@ -432,6 +432,57 @@ function Reception() {
 
 
 
+type Wish = { id: string; name: string; message: string; created_at: string };
+
+function Wishes() {
+  const [wishes, setWishes] = useState<Wish[]>([]);
+  const [name, setName] = useState("");
+  const [message, setMessage] = useState("");
+  const [busy, setBusy] = useState(false);
+  const [err, setErr] = useState("");
+
+  useEffect(() => {
+    try { setWishes(JSON.parse(localStorage.getItem("wishes") || "[]")); } catch { /* ignore */ }
+  }, []);
+
+  const submit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    const n = name.trim(), m = message.trim();
+    if (!n || !m) return setErr("Please add your name and a wish.");
+    if (n.length > 60 || m.length > 500) return setErr("That's a little long — please shorten it.");
+    setBusy(true); setErr("");
+    const data: Wish = { id: crypto.randomUUID(), name: n, message: m, created_at: new Date().toISOString() };
+    setBusy(false);
+    setWishes((w) => { const next = [data, ...w]; localStorage.setItem("wishes", JSON.stringify(next)); return next; }); setName(""); setMessage("");
+  };
+
+  return (
+    <section className="px-4 pb-16 pt-14 sm:pt-16">
+      <Reveal>
+        <CreamCard>
+          <img src={ring} alt="" className="float-soft mx-auto mb-2 w-20 sm:w-24" />
+          <Label>Wishes Book</Label>
+          <p className="mt-3 font-script text-3xl leading-none text-rose sm:text-4xl">Leave your blessings</p>
+          <form onSubmit={submit} className="mt-6 space-y-3 text-left font-serif">
+            <input value={name} onChange={(e) => setName(e.target.value)} maxLength={60} placeholder="Your name" className="w-full rounded-md border border-gold/40 bg-background/70 px-4 py-3 text-sm outline-none transition focus:border-gold focus:ring-2 focus:ring-gold/20" />
+            <textarea value={message} onChange={(e) => setMessage(e.target.value)} maxLength={500} rows={3} placeholder="Write your wish for Minha Fathima & Mohammed Safvan…" className="w-full resize-none rounded-md border border-gold/40 bg-background/70 px-4 py-3 text-sm outline-none transition focus:border-gold focus:ring-2 focus:ring-gold/20" />
+            {err && <p className="text-sm text-destructive">{err}</p>}
+            <button disabled={busy} className="btn-gold w-full rounded-full py-3 text-[10px] uppercase tracking-[0.25em] text-primary-foreground disabled:opacity-60 sm:text-xs sm:tracking-[0.3em]">{busy ? "Sending…" : "Send Wish"}</button>
+          </form>
+          <div className="mt-8 max-h-96 space-y-4 overflow-y-auto pr-1 text-left">
+            {wishes.length === 0 && <p className="text-center font-serif text-sm italic text-muted-foreground">Be the first to leave a wish.</p>}
+            {wishes.map((w) => (
+              <div key={w.id} className="wish-in rounded-md border border-gold/30 bg-background/60 p-4">
+                <p className="font-serif text-sm leading-relaxed text-foreground">"{w.message}"</p>
+                <p className="mt-2 font-script text-xl text-rose sm:text-2xl">— {w.name}</p>
+              </div>
+            ))}
+          </div>
+        </CreamCard>
+      </Reveal>
+    </section>
+  );
+}
 
 
 function Footer() {
@@ -563,7 +614,6 @@ function Index() {
             <Hero />
             <Ceremony />
             <Reception />
-            <Wishes />
             <Footer />
           </div>
         )}
