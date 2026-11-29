@@ -8,7 +8,7 @@ import music from "@/assets/wedding_music.mp3.asset.json";
 import ring from "@/assets/ring.webp";
 export const Route = createFileRoute("/")({
   head: () => ({
-    meta: [      mk.l;#\ 
+    meta: [
       { title: "Minha Fathima & Mohammed Safvan — Wedding Invitation" },
       { name: "description", content: "Join us on Tuesday, 23 February 2027 at the Four Seasons Kingdom Centre, Riyadh." },
       { property: "og:title", content: "Minha Fathima & Mohammed Safvan — Wedding Invitation" },
