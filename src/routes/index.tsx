@@ -7,7 +7,7 @@ import music from "@/assets/wedding-music.mp3";
 import ring from "@/assets/ring.webp";
 import couple from "@/assets/couple.png";
 import bird from "@/assets/bird.webp";
-import bell from "@assets/bell.webp";
+import bell from "@/assets/bell.webp";
 
 
 export const Route = createFileRoute("/")({
