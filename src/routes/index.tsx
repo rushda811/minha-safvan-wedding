@@ -301,50 +301,33 @@ we announce our wedding
 
 function BarakallahCard() {
   return (
-    <section className="px-4 py-8 sm:py-10">
-      <Reveal>
-        <CreamCard flowers={false}>
-          {/* Bell decorations on both sides */}
-          <div className="pointer-events-none absolute inset-0 flex items-center justify-between px-2 sm:px-4">
-            <img
-              src={bell}
-              alt=""
-              className="w-12 object-contain sm:w-16"
-            />
-            <img
-              src={bell}
-              alt=""
-              className="w-12 scale-x-[-1] object-contain sm:w-16"
-            />
-          </div>
+    <Section>
+      <Card className="relative overflow-hidden py-20 text-center sm:py-28">
+        <Flowers left={bell} right={bell} faded />
 
-          {/* Quote content */}
-          <div className="relative z-10 mx-auto max-w-[340px] px-5 sm:px-8">
-            <img
-              src={bird}
-              alt="Decorative bird"
-              className="mx-auto mb-5 h-16 w-16 object-contain sm:h-20 sm:w-20"
-            />
+        <img
+          src={bird}
+          alt=""
+          className="mx-auto mb-5 h-16 w-16 object-contain sm:h-20 sm:w-20"
+        />
 
-            <p
-              dir="rtl"
-              className="font-serif text-xl leading-[2] text-gold-text sm:text-2xl"
-            >
-              بَارَكَ اللهُ لَكُمَا وَبَارَكَ عَلَيْكُمَا وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ
-            </p>
+        <p
+          className="font-arabic text-2xl leading-loose text-cocoa sm:text-3xl"
+          dir="rtl"
+        >
+          بَارَكَ اللهُ لَكُمَا وَبَارَكَ عَلَيْكُمَا وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ
+        </p>
 
-            <Divider />
+        <Divider />
 
-            <p className="font-serif text-sm italic leading-relaxed text-muted-foreground sm:text-base">
-              "May Allah bless you both, shower His blessings upon you, and unite you in goodness."
-            </p>
-          </div>
-        </CreamCard>
-      </Reveal>
-    </section>
+        <p className="mx-auto max-w-md px-4 text-lg italic leading-relaxed text-cocoa">
+          "May Allah bless you both, shower His blessings upon you, and unite
+          you in goodness."
+        </p>
+      </Card>
+    </Section>
   );
 }
-
 function useCountdown() {
   const [now, setNow] = useState<number | null>(null);
 
