@@ -3,7 +3,7 @@ import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { CalendarPlus, ChevronLeft, ChevronRight, MapPin, Pause, Play } from "lucide-react";
 import tile from "@/assets/floral-tile.webp";
 import flower from "@/assets/flower.webp";
-import music from "@/assets/wedding_music.mp3.asset.json";
+import music from "@/assets/wedding_music.mp3";
 import ring from "@/assets/ring.webp";
 import couple from "@/assets/couple.png";
 import bird from "@/assets/bird.webp";
@@ -566,7 +566,7 @@ function Index() {
       <div className="pointer-events-none fixed inset-0" style={{ background: "radial-gradient(circle at 50% 40%, transparent 45%, var(--vignette) 100%)" }} />
 
       <div className="relative z-10">
-        <audio ref={audioRef} src={music.url} loop preload="auto" />
+        <audio ref={audioRef} src={music} loop preload="auto" />
         {pop && <Confetti />}
 
         <button onClick={toggleMusic} aria-label={playing ? "Pause music" : "Play music"} className="btn-gold fixed bottom-5 right-5 z-40 flex h-12 w-12 items-center justify-center rounded-full text-primary-foreground">
