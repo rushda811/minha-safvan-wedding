@@ -280,3 +280,12 @@
   scrollbar-width: none;
   &::-webkit-scrollbar { display: none; }
 }
+
+/* Soft rose-gold glow for couple names */
+.text-glow {
+  text-shadow:
+    0 0 3px oklch(1 0 0 / 0.9),
+    0 0 8px oklch(0.85 0.12 25 / 0.65),
+    0 0 16px oklch(0.74 0.11 80 / 0.45),
+    0 2px 4px oklch(0.4 0.06 40 / 0.25);
+}
