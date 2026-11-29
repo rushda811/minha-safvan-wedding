@@ -7,7 +7,7 @@ import music from "@/assets/wedding-music.mp3";
 import ring from "@/assets/ring.webp";
 import couple from "@/assets/couple.png";
 import bird from "@/assets/bird.webp";
-import bell from "@/assets/bell.webp";
+// import bell from "@/assets/bell.webp";
 
 
 export const Route = createFileRoute("/")({
@@ -299,46 +299,32 @@ we announce our wedding
   );
 }
 
-
-function BarakallahCard() {
+function WeddingQuoteCard() {
   return (
-    <section className="px-4 py-14 sm:py-16">
+    <section className="px-4 py-8 sm:py-10">
       <Reveal>
-        <CreamCard flowers={false}>
-          {/* Faded bells on both sides */}
-          <img
-            src={bell}
-            alt=""
-            className="pointer-events-none absolute left-0 top-1/2 w-14 -translate-y-1/2 opacity-40 object-contain sm:w-20"
-          />
+        <CreamCard>
+          <Label>A Beautiful Beginning</Label>
 
-          <img
-            src={bell}
-            alt=""
-            className="pointer-events-none absolute right-0 top-1/2 w-14 -translate-y-1/2 -scale-x-100 opacity-40 object-contain sm:w-20"
-          />
-
-          {/* Bird */}
-          <img
-            src={bird}
-            alt=""
-            className="mx-auto mb-5 h-16 w-16 object-contain sm:h-20 sm:w-20"
-          />
-
-          {/* Arabic blessing */}
-          <p
-            className="font-arabic px-5 text-2xl leading-loose text-gold-text sm:px-8 sm:text-3xl"
-            dir="rtl"
-          >
-            بَارَكَ اللهُ لَكُمَا وَبَارَكَ عَلَيْكُمَا وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ
+          <p className="mx-auto mt-6 max-w-md font-script text-3xl leading-relaxed text-rose sm:text-4xl">
+            Two hearts, two souls,
+            <br />
+            one beautiful journey.
           </p>
 
           <Divider />
 
-          {/* English translation */}
-          <p className="mx-auto max-w-md px-4 font-serif text-base italic leading-relaxed text-muted-foreground sm:text-lg">
-            "May Allah bless you both, shower His blessings upon you, and unite you in goodness."
+          <p className="mx-auto max-w-sm font-serif text-base italic leading-relaxed text-muted-foreground sm:text-lg">
+            May your love grow stronger with every passing day,
+            your home be filled with happiness,
+            and your journey together be blessed with endless peace.
           </p>
+
+          <img
+            src={ring}
+            alt=""
+            className="mx-auto mt-6 h-16 w-16 object-contain sm:h-20 sm:w-20"
+          />
         </CreamCard>
       </Reveal>
     </section>
@@ -660,7 +646,7 @@ function Index() {
           <div>
          <Hero />
 <Ceremony />
-<BarakallahCard />
+<WeddingQuoteCard/>
 <Reception />
 <Footer />
           </div>
