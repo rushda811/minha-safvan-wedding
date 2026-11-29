@@ -6,6 +6,8 @@ import flower from "@/assets/flower.webp";
 import frame from "@/assets/hero-frame.webp";
 import music from "@/assets/wedding_music.mp3.asset.json";
 import ring from "@/assets/ring.webp";
+import couple from "@/assets/couple.png";
+
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
@@ -119,36 +121,43 @@ function Confetti() {
 /* ---------- sections ---------- */
 function Hero() {
   return (
-    <section className="hero-in relative flex min-h-[100svh] items-center justify-center px-4 py-10">
+    <section className="hero-in relative flex min-h-[100svh] flex-col items-center justify-center px-4 py-10">
+
+      {/* Frame with couple image */}
       <div className="relative w-[min(90vw,440px)]">
-        <img src={frame} alt="" className="w-full drop-shadow-2xl" />
-        <div className="absolute inset-0 flex flex-col items-center justify-center px-6 text-center sm:px-10">
-<p
-  className="rise foil-text whitespace-nowrap font-script text-[clamp(13px,3.5vw,25px)] leading-none"
-  style={{
-    animationDelay: "0.3s",
-    direction: "rtl",
-  }}
->
-  بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
-</p>          <div className="rise mt-5 h-px w-24 bg-gradient-to-r from-transparent via-gold to-transparent sm:mt-6 sm:w-28" style={{ animationDelay: "0.6s" }} />
-<h2 className="rise mt-6 font-script text-5xl leading-none text-rose sm:mt-8 sm:text-7xl">
-  Minha
-</h2>
+        <img
+          src={frame}
+          alt=""
+          className="w-full drop-shadow-2xl"
+        />
 
-<span className="rise my-2 font-script text-3xl text-gold-text sm:my-3 sm:text-5xl">
-  &
-</span>
-
-<h2 className="rise font-script text-5xl leading-none text-rose sm:text-7xl">
-  Safvan
-</h2>
+        <div className="absolute inset-0 flex items-center justify-center px-[13%] py-[12%]">
+          <img
+            src={couple}
+            alt="Minha Fathima and Mohammed Safvan"
+            className="h-full w-full object-contain"
+          />
         </div>
       </div>
+
+      {/* Names below the frame */}
+      <div className="mt-5 text-center sm:mt-7">
+        <h2 className="rise font-script text-5xl leading-tight text-rose sm:text-7xl">
+          Minha Fathima
+        </h2>
+
+        <span className="rise my-1 block font-script text-3xl text-gold-text sm:text-5xl">
+          &
+        </span>
+
+        <h2 className="rise font-script text-5xl leading-tight text-rose sm:text-7xl">
+          Mohammed Safvan
+        </h2>
+      </div>
+
     </section>
   );
 }
-
 function Ceremony() {
   return (
     <section className="px-4 py-14 sm:py-16">
@@ -318,8 +327,7 @@ function Reception() {
           <p className="mt-4 font-script text-2xl text-rose sm:text-3xl">The reception will take place at:</p>
           <DateBlock time="18:00" />
           <div className="mt-6 flex justify-center gap-6 font-serif text-sm text-muted-foreground sm:gap-10">
-            <div><p className="font-script text-xl text-rose sm:text-2xl">Reception</p>19:30</div>
-          </div>
+      
           <Divider />
           <p className="foil-text font-script text-3xl leading-none sm:text-4xl">Countdown</p>
           <div className="mt-4 grid grid-cols-4 gap-2">
