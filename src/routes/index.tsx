@@ -302,6 +302,20 @@ function BarakallahCard() {
     <section className="px-4 py-8 sm:py-10">
       <Reveal>
         <CreamCard flowers={false}>
+          {/* Left bell */}
+          <img
+            src={bell}
+            alt=""
+            className="pointer-events-none absolute left-2 top-1/2 w-12 -translate-y-1/2 object-contain sm:left-4 sm:w-16"
+          />
+
+          {/* Right bell */}
+          <img
+            src={bell}
+            alt=""
+            className="pointer-events-none absolute right-2 top-1/2 w-12 -translate-y-1/2 scale-x-[-1] object-contain sm:right-4 sm:w-16"
+          />
+
           {/* Bird in the center */}
           <img
             src={bird}
@@ -309,7 +323,7 @@ function BarakallahCard() {
             className="mx-auto mb-5 h-16 w-16 object-contain sm:h-20 sm:w-20"
           />
 
-          {/* Full Arabic blessing */}
+          {/* Arabic blessing */}
           <p
             dir="rtl"
             className="font-serif text-2xl leading-[2] text-gold-text sm:text-3xl"
