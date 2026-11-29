@@ -151,14 +151,66 @@ function Ceremony() {
       <Reveal>
         <CreamCard>
           <Label>Ceremony Info</Label>
-          <div className="mt-6 grid grid-cols-2 gap-3 font-serif text-xs text-muted-foreground sm:mt-8 sm:gap-4 sm:text-sm">
-            <div><p className="text-gold-text">Mr. &amp; Mrs.</p><p>Minha Fathima</p><p>Mohammed Safvan</p></div>
-            <div><p className="text-gold-text">Mr. &amp; Mrs.</p><p>Minha Fathima </p><p>Mohammed Safvan</p></div>
+
+          {/* Parents */}
+          <div className="mt-7 grid grid-cols-2 gap-4 font-serif text-sm text-muted-foreground sm:mt-8 sm:gap-6 sm:text-base">
+            <div>
+              <p className="mb-2 text-base font-semibold text-gold-text sm:text-lg">
+                Mr. & Mrs.
+              </p>
+              <p className="text-base sm:text-lg">Mujeeb</p>
+              <p className="text-base sm:text-lg">Riyasa</p>
+            </div>
+
+            <div>
+              <p className="mb-2 text-base font-semibold text-gold-text sm:text-lg">
+                Mr. & Mrs.
+              </p>
+              <p className="text-base sm:text-lg">Moosakutty</p>
+              <p className="text-base sm:text-lg">Ummu Salma</p>
+            </div>
           </div>
-          <p className="mt-6 font-script text-2xl leading-snug text-gold-text sm:mt-8 sm:text-3xl">With hearts full of happiness<br />we announce our wedding</p>
-          <h3 className="mt-5 font-script text-3xl leading-none text-rose sm:mt-6 sm:text-5xl">Minha Fathima</h3>
-          <p className="font-script text-2xl text-gold-text sm:text-3xl">&</p>
-          <h3 className="font-script text-3xl leading-none text-rose sm:text-5xl">Mohammed Safvan</h3>     
+
+          {/* Islamic quote */}
+          <div className="mx-auto mt-8 max-w-sm">
+            <p
+              className="font-serif text-lg leading-relaxed text-gold-text sm:text-xl"
+              dir="rtl"
+            >
+              وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ
+              أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا
+            </p>
+
+            <p className="mt-3 font-serif text-xs italic leading-relaxed text-muted-foreground sm:text-sm">
+              “And among His signs is that He created for you spouses
+              from among yourselves so that you may find comfort in them.”
+            </p>
+
+            <p className="mt-2 text-xs tracking-widest text-gold-text">
+              SURAH AR-RUM · 30:21
+            </p>
+          </div>
+
+          <Divider />
+
+          <p className="mt-6 font-script text-2xl leading-snug text-gold-text sm:mt-8 sm:text-3xl">
+            With hearts full of happiness
+            <br />
+            we announce our wedding
+          </p>
+
+          <h3 className="mt-5 font-script text-3xl leading-none text-rose sm:mt-6 sm:text-5xl">
+            Minha Fathima
+          </h3>
+
+          <p className="font-script text-2xl text-gold-text sm:text-3xl">
+            &
+          </p>
+
+          <h3 className="font-script text-3xl leading-none text-rose sm:text-5xl">
+            Mohammed Safvan
+          </h3>
+
           <Divider />
         </CreamCard>
       </Reveal>
