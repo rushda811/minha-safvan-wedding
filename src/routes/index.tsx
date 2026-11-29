@@ -51,14 +51,6 @@ export const Route = createFileRoute("/")({
   property: "og:image:type",
   content: "image/png",
 },
-{
-  property: "og:image:width",
-  content: "1200",
-},
-{
-  property: "og:image:height",
-  content: "630",
-},
       {
         property: "og:image:alt",
         content: "Wedding portrait of Minha Fathima and Mohammed Safvan",
