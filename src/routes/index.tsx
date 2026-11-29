@@ -10,9 +10,9 @@ export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       { title: "Minha Fathima & Mohammed Safvan — Wedding Invitation" },
-      { name: "description", content: "Join us on Tuesday, 23 February 2027 at the Four Seasons Kingdom Centre, Riyadh." },
+      { name: "description", content: "Join us on Tuesday, 23 December 2027 at the Four Seasons Kingdom Centre, Riyadh." },
       { property: "og:title", content: "Minha Fathima & Mohammed Safvan — Wedding Invitation" },
-      { property: "og:description", content: "Save the date: 23 February 2027, Riyadh." },
+      { property: "og:description", content: "Save the date: 23 December 2027, Riyadh." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -20,7 +20,7 @@ export const Route = createFileRoute("/")({
   component: Index,
 });
 
-const WEDDING = new Date("2027-02-23T18:00:00+03:00");
+const WEDDING = new Date("2026-12-20T18:00:00+03:00");
 const VENUE = "Four Seasons Kingdom Centre, Riyadh, Saudi Arabia";
 
 /* ---------- helpers ---------- */
@@ -80,14 +80,18 @@ function SectionTitle({ kicker, title, sub }: { kicker: string; title: string; s
 function DateBlock({ time }: { time: string }) {
   return (
     <div className="mt-4 flex items-center justify-center gap-3 font-serif text-gold-text sm:gap-4">
-      <div className="text-right text-[10px] uppercase leading-5 tracking-[0.2em] sm:text-xs sm:leading-5 sm:tracking-[0.25em]">
+      <div className="text-right text-[10px] uppercase leading-5 tracking-[0.2em] sm:text-xs">
         <div>At {time}</div>
-        <div>Tuesday</div>
+        <div>Sunday</div>
       </div>
-      <div className="border-x border-gold/50 px-3 font-script text-5xl leading-none text-rose sm:px-4 sm:text-6xl">23</div>
-      <div className="text-left text-[10px] uppercase leading-5 tracking-[0.2em] sm:text-xs sm:leading-5 sm:tracking-[0.25em]">
-        <div>February</div>
-        <div>2027</div>
+
+      <div className="border-x border-gold/50 px-3 font-script text-5xl leading-none text-rose sm:px-4 sm:text-6xl">
+        20
+      </div>
+
+      <div className="text-left text-[10px] uppercase leading-5 tracking-[0.2em] sm:text-xs">
+        <div>December</div>
+        <div>2026</div>
       </div>
     </div>
   );
@@ -217,7 +221,28 @@ function Ceremony() {
     </section>
   );
 }
+function useCountdown() {
+  const [now, setNow] = useState<number | null>(null);
 
+  useEffect(() => {
+    setNow(Date.now());
+
+    const t = setInterval(() => setNow(Date.now()), 1000);
+    return () => clearInterval(t);
+  }, []);
+
+  const diff = Math.max(
+    0,
+    WEDDING.getTime() - (now ?? Date.now())
+  );
+
+  return {
+    d: Math.floor(diff / 864e5),
+    h: Math.floor(diff / 36e5) % 24,
+    m: Math.floor(diff / 6e4) % 60,
+    s: Math.floor(diff / 1e3) % 60,
+  };
+}
 
 function Countdown() {
   const { d, h, m, s } = useCountdown();
@@ -246,13 +271,13 @@ function Countdown() {
 }
 
 function MiniCalendar() {
-  // February 2027 starts on a Monday
+  // December 2027 starts on a Monday
   const cells = [null, ...Array.from({ length: 28 }, (_, i) => i + 1)];
   return (
     <div className="plaque relative mx-auto mt-6 w-[min(100%,320px)] overflow-hidden rounded-md px-4 py-5 sm:px-6">
       <div className="pointer-events-none absolute inset-1.5 rounded-sm border border-gold/40" />
       <div className="relative">
-        <p className="mb-2 font-script text-3xl leading-none text-rose">February 2027</p>
+        <p className="mb-2 font-script text-3xl leading-none text-rose">December 2027</p>
         <div className="grid grid-cols-7 gap-1 text-xs">
           {["S", "M", "T", "W", "T", "F", "S"].map((d, i) => <div key={i} className="py-1 text-center font-serif text-[10px] uppercase tracking-widest text-gold-text">{d}</div>)}
           {cells.map((d, i) => (
@@ -480,7 +505,7 @@ function Index() {
                 <span className="rise my-1 font-script text-3xl text-gold-text sm:text-4xl" style={{ animationDelay: "1.1s" }}>&</span>
                 <h1 className="rise font-script text-5xl leading-none text-rose sm:text-6xl" style={{ animationDelay: "1.3s" }}>Safvan</h1>
                 <div className="rise mt-5 h-px w-24 bg-gradient-to-r from-transparent via-gold to-transparent sm:mt-6" style={{ animationDelay: "1.5s" }} />
-                <p className="rise mt-4 font-serif text-base tracking-[0.12em] text-gold-text sm:text-lg sm:tracking-[0.2em]" style={{ animationDelay: "1.7s" }}>23 · February · 2027</p>
+                <p className="rise mt-4 font-serif text-base tracking-[0.12em] text-gold-text sm:text-lg sm:tracking-[0.2em]" style={{ animationDelay: "1.7s" }}>20 . December . 2026</p>
                 <button onClick={openInvite} className="rise btn-gold mt-7 rounded-full px-8 py-3 font-serif text-xs uppercase tracking-[0.25em] text-primary-foreground sm:mt-8 sm:text-sm sm:tracking-[0.3em]" style={{ animationDelay: "2s" }}>Open</button>
               </div>
             </div>
