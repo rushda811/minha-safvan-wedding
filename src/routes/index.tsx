@@ -99,8 +99,7 @@ export const Route = createFileRoute("/")({
   component: Index,
 });
 
-const WEDDING = new Date("2026-12-20T18:00:00+03:00");
-const VENUE = "Four Seasons Kingdom Centre, Riyadh, Saudi Arabia";
+const WEDDING = new Date("2026-12-19T18:00:00+03:00");const VENUE = "Four Seasons Kingdom Centre, Riyadh, Saudi Arabia";
 
 /* ---------- helpers ---------- */
 function Reveal({ children, className = "", delay = 0 }: { children: ReactNode; className?: string; delay?: number }) {
@@ -315,6 +314,46 @@ we announce our wedding
   );
 }
 
+
+function Blessing() {
+  return (
+    <section className="px-4 py-10 sm:py-14">
+      <Reveal>
+        <CreamCard>
+          <Label>A Wedding Blessing</Label>
+
+          <p
+            dir="rtl"
+            className="mt-7 font-serif text-3xl leading-[2.1] text-gold-text sm:text-4xl"
+          >
+            بَارَكَ اللَّهُ لَكُمَا
+            وَبَارَكَ عَلَيْكُمَا
+            وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ
+          </p>
+
+          <p className="mt-5 font-serif text-base italic leading-relaxed text-rose sm:text-lg">
+            Barakallahu lakuma, wa baraka
+            'alaykuma, wa jama'a baynakuma fi khayr.
+          </p>
+
+          <Divider />
+
+          <p className="mx-auto max-w-md font-serif text-base leading-8 text-gold-text sm:text-lg">
+            May Allah bless you both, shower His blessings
+            upon your marriage, and unite your hearts in
+            goodness, love and mercy.
+          </p>
+
+          <p className="mt-6 font-serif text-xs font-semibold uppercase tracking-[0.3em] text-gold-text">
+            Aameen
+          </p>
+        </CreamCard>
+      </Reveal>
+    </section>
+  );
+}
+
+
 function useCountdown() {
   const [now, setNow] = useState<number | null>(null);
 
@@ -365,25 +404,53 @@ function Countdown() {
 }
 
 function MiniCalendar() {
-  // December 2027 starts on a Monday
-  const cells = [null, ...Array.from({ length: 28 }, (_, i) => i + 1)];
+  // December 2026 starts on Tuesday
+  const cells = [
+    null,
+    null,
+    ...Array.from({ length: 31 }, (_, i) => i + 1),
+  ];
+
   return (
     <div className="plaque relative mx-auto mt-6 w-[min(100%,320px)] overflow-hidden rounded-md px-4 py-5 sm:px-6">
       <div className="pointer-events-none absolute inset-1.5 rounded-sm border border-gold/40" />
+
       <div className="relative">
-        <p className="mb-2 font-script text-3xl leading-none text-rose">December 2027</p>
+        <p className="mb-3 font-script text-3xl leading-none text-rose">
+          December 2026
+        </p>
+
         <div className="grid grid-cols-7 gap-1 text-xs">
-          {["S", "M", "T", "W", "T", "F", "S"].map((d, i) => <div key={i} className="py-1 text-center font-serif text-[10px] uppercase tracking-widest text-gold-text">{d}</div>)}
+          {["S", "M", "T", "W", "T", "F", "S"].map((d, i) => (
+            <div
+              key={i}
+              className="py-1 text-center font-serif text-[10px] uppercase tracking-widest text-gold-text"
+            >
+              {d}
+            </div>
+          ))}
+
           {cells.map((d, i) => (
-            <div key={i} className={`flex aspect-square items-center justify-center rounded-full font-serif text-sm ${d === 23 ? "heart-day btn-gold text-primary-foreground" : "text-muted-foreground"}`}>{d ?? ""}</div>
+            <div
+              key={i}
+              className={`flex aspect-square items-center justify-center rounded-full font-serif text-sm ${
+                d === 19
+                  ? "heart-day btn-gold text-primary-foreground"
+                  : "text-muted-foreground"
+              }`}
+            >
+              {d ?? ""}
+            </div>
           ))}
         </div>
-        <p className="mt-3 text-center font-serif text-[10px] uppercase tracking-[0.25em] text-gold-text">Mark the day</p>
+
+        <p className="mt-3 text-center font-serif text-[10px] uppercase tracking-[0.25em] text-gold-text">
+          Mark the day
+        </p>
       </div>
     </div>
   );
 }
-
 function downloadIcs() {
   const ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Minha FathimaMohammed Safvan//Wedding//EN", "BEGIN:VEVENT", "UID:Minha Fathima-Mohammed Safvan-20270223@wedding", "DTSTAMP:20261109T000000Z", "DTSTART:20270223T150000Z", "DTEND:20270223T203000Z", "SUMMARY:Wedding of Minha Fathima & Mohammed Safvan", `LOCATION:${VENUE}`, "END:VEVENT", "END:VCALENDAR"].join("\r\n");
   const a = document.createElement("a");
@@ -630,7 +697,7 @@ function Index() {
           <div>
          <Hero />
 <Ceremony />
-
+<Blessing/>
 <Reception />
 <Footer />
           </div>
