@@ -6,6 +6,8 @@ import flower from "@/assets/flower.webp";
 import music from "@/assets/wedding_music.mp3.asset.json";
 import ring from "@/assets/ring.webp";
 import couple from "@/assets/couple.png";
+import bird from "@/assets/bird.webp";
+
 
 export const Route = createFileRoute("/")({
   head: () => ({
