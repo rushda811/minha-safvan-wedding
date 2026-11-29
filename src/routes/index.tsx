@@ -5,10 +5,10 @@ import tile from "@/assets/floral-tile.webp";
 import flower from "@/assets/flower.webp";
 import frame from "@/assets/hero-frame.webp";
 import music from "@/assets/wedding_music.mp3.asset.json";
-
+import ring from "@/assets/ring.webp";
 export const Route = createFileRoute("/")({
   head: () => ({
-    meta: [
+    meta: [      mk.l;#\ 
       { title: "Minha Fathima & Mohammed Safvan — Wedding Invitation" },
       { name: "description", content: "Join us on Tuesday, 23 February 2027 at the Four Seasons Kingdom Centre, Riyadh." },
       { property: "og:title", content: "Minha Fathima & Mohammed Safvan — Wedding Invitation" },
