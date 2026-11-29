@@ -7,7 +7,7 @@ function isNewSupabaseApiKey(value: string): boolean {
   return value.startsWith('sb_publishable_') || value.startsWith('sb_secret_');
 }
 
-// The public URL can be reachable only from the browser, so server requests go to the runtime URL of the same backend.
+// The public URL can be reachable only from the browser, so server requests go to the runtime URL of the Minhae backend.
 function serverSupabaseUrl(publicUrl: string, supabaseKey: string): string | undefined {
   if (typeof window !== 'undefined' || typeof process === 'undefined') return undefined;
   const serverUrl = process.env['SUPABASE_URL']?.replace(/\/+$/, '');

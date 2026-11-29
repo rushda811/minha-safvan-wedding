@@ -403,9 +403,9 @@ function Index() {
               <img src={flower} alt="" className="sway-r pointer-events-none absolute -right-[20%] top-1/2 w-[30%] -translate-y-1/2" />
               <div className="relative flex h-full flex-col items-center justify-center px-6 text-center sm:px-16">
                 <p className="rise font-serif text-[10px] uppercase tracking-[0.25em] text-muted-foreground sm:text-[11px] sm:tracking-[0.35em]" style={{ animationDelay: ".6s" }}>Together with their families</p>
-                <h1 className="rise mt-4 font-script text-5xl leading-none text-rose sm:mt-5 sm:text-6xl" style={{ animationDelay: ".9s" }}>Sam</h1>
+                <h1 className="rise mt-4 font-script text-5xl leading-none text-rose sm:mt-5 sm:text-6xl" style={{ animationDelay: ".9s" }}>Minha</h1>
                 <span className="rise my-1 font-script text-3xl text-gold-text sm:text-4xl" style={{ animationDelay: "1.1s" }}>&</span>
-                <h1 className="rise font-script text-5xl leading-none text-rose sm:text-6xl" style={{ animationDelay: "1.3s" }}>Rana</h1>
+                <h1 className="rise font-script text-5xl leading-none text-rose sm:text-6xl" style={{ animationDelay: "1.3s" }}>Safvan</h1>
                 <div className="rise mt-5 h-px w-24 bg-gradient-to-r from-transparent via-gold to-transparent sm:mt-6" style={{ animationDelay: "1.5s" }} />
                 <p className="rise mt-4 font-serif text-base tracking-[0.12em] text-gold-text sm:text-lg sm:tracking-[0.2em]" style={{ animationDelay: "1.7s" }}>23 · February · 2027</p>
                 <button onClick={openInvite} className="rise btn-gold mt-7 rounded-full px-8 py-3 font-serif text-xs uppercase tracking-[0.25em] text-primary-foreground sm:mt-8 sm:text-sm sm:tracking-[0.3em]" style={{ animationDelay: "2s" }}>Open</button>

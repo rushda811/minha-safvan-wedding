@@ -7,4 +7,4 @@
 - [x] Photo collage needs left/right buttons
 - [x] Move music button to bottom-right corner
 - [x] Calendar needs a pink card look
-- [x] Mobile friendly, same look as desktop
+- [x] Mobile friendly, Minhae look as desktop
