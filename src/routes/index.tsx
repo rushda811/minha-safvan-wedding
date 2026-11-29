@@ -219,15 +219,30 @@ function Ceremony() {
 }
 
 
-function useCountdown() {
-  const [now, setNow] = useState<number | null>(null);
-  useEffect(() => {
-    setNow(Date.now());
-    const t = setInterval(() => setNow(Date.now()), 1000);
-    return () => clearInterval(t);
-  }, []);
-  const diff = Math.max(0, WEDDING.getTime() - (now ?? WEDDING.getTime()));
-  return { d: Math.floor(diff / 864e5), h: Math.floor(diff / 36e5) % 24, m: Math.floor(diff / 6e4) % 60, s: Math.floor(diff / 1e3) % 60 };
+function Countdown() {
+  const { d, h, m, s } = useCountdown();
+
+  const items = [
+    ["Days", d],
+    ["Hours", h],
+    ["Minutes", m],
+    ["Seconds", s],
+  ] as const;
+
+  return (
+    <div className="grid grid-cols-4 gap-3 sm:gap-5">
+      {items.map(([label, value]) => (
+        <div key={label} className="text-center">
+          <p className="font-serif text-3xl font-semibold text-rose sm:text-5xl md:text-6xl">
+            {String(value).padStart(2, "0")}
+          </p>
+          <p className="mt-2 text-xs font-medium tracking-wider text-gold-text sm:text-sm">
+            {label}
+          </p>
+        </div>
+      ))}
+    </div>
+  );
 }
 
 function MiniCalendar() {
@@ -287,6 +302,19 @@ function Reception() {
           <Label>Wedding Reception Venue</Label>
           <p className="mt-3 font-script text-3xl leading-none text-rose sm:text-4xl">Four Seasons Kingdom Centre</p>
           <p className="mt-1 font-serif text-sm text-muted-foreground sm:text-base">Riyadh, Saudi Arabia</p>
+          {/* Venue Map */}
+<div className="mt-5 overflow-hidden rounded-xl border border-gold/40 shadow-sm">
+  <iframe
+    title="Four Seasons Kingdom Centre Map"
+    src="https://maps.google.com/maps?q=Four%20Seasons%20Hotel%20Riyadh%20Kingdom%20Centre&t=&z=15&ie=UTF8&iwloc=&output=embed"
+    width="100%"
+    height="220"
+    style={{ border: 0 }}
+    loading="lazy"
+    referrerPolicy="no-referrer-when-downgrade"
+    allowFullScreen
+  />
+</div>
           <a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(VENUE)}`} target="_blank" rel="noreferrer" className="btn-gold mt-5 inline-flex items-center gap-2 rounded-full px-6 py-2.5 font-serif text-[10px] uppercase tracking-[0.2em] text-primary-foreground sm:text-xs sm:tracking-[0.25em]"><MapPin className="h-4 w-4" />Get Directions</a>
           <Divider />
         </CreamCard>
