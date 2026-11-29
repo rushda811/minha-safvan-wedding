@@ -303,7 +303,7 @@ function BarakallahCard() {
   return (
     <Section>
       <Card className="relative overflow-hidden py-20 text-center sm:py-28">
-        <Flowers left={bell} right={bell} faded />
+        <Flowers left={bell} right={bell}  />
 
         <img
           src={bird}
