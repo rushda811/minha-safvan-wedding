@@ -12,12 +12,71 @@ import bird from "@/assets/bird.webp";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Minha Fathima & Mohammed Safvan — Wedding Invitation" },
-      { name: "description", content: "Join us on Tuesday, 23 December 2027 at the Four Seasons Kingdom Centre, Riyadh." },
-      { property: "og:title", content: "Minha Fathima & Mohammed Safvan — Wedding Invitation" },
-      { property: "og:description", content: "Save the date: 23 December 2027, Riyadh." },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
+      // Browser title
+      {
+        title: "Minha Fathima & Mohammed Safvan | A Royal Wedding Celebration",
+      },
+
+      // Search engine description
+      {
+        name: "description",
+        content:
+          "With the blessings of their families, Minha Fathima and Mohammed Safvan invite you to celebrate their wedding on Saturday, 19 December 2026, at Anaswara Auditorium, Kottakkal.",
+      },
+
+      // Open Graph – WhatsApp, Facebook, etc.
+      {
+        property: "og:type",
+        content: "website",
+      },
+      {
+        property: "og:title",
+        content: "The Wedding of Minha Fathima & Mohammed Safvan",
+      },
+      {
+        property: "og:description",
+        content:
+          "Two hearts, one beautiful beginning. Join us as we celebrate the wedding of Minha Fathima and Mohammed Safvan on 19 December 2026.",
+      },
+      {
+        property: "og:image",
+        content: "https://minha-safvan-wedding.vercel.app/wedding-preview.png",
+      },
+      {
+        property: "og:image:alt",
+        content: "Wedding portrait of Minha Fathima and Mohammed Safvan",
+      },
+      {
+        property: "og:image:width",
+        content: "1200",
+      },
+      {
+        property: "og:image:height",
+        content: "630",
+      },
+      {
+        property: "og:url",
+        content: "https://minha-safvan-wedding.vercel.app/",
+      },
+
+      // Twitter / X preview
+      {
+        name: "twitter:card",
+        content: "summary_large_image",
+      },
+      {
+        name: "twitter:title",
+        content: "Minha Fathima & Mohammed Safvan | Wedding Invitation",
+      },
+      {
+        name: "twitter:description",
+        content:
+          "A beautiful beginning awaits. Celebrate with us on 19 December 2026.",
+      },
+      {
+        name: "twitter:image",
+        content: "https://minha-safvan-wedding.vercel.app/wedding-preview.png",
+      },
     ],
   }),
   component: Index,
