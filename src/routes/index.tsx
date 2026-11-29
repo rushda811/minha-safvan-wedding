@@ -131,13 +131,15 @@ function Hero() {
           className="w-full drop-shadow-2xl"
         />
 
-<div className="absolute inset-0 overflow-hidden px-[13%] py-[12%]">
-  <img
-    src={couple}
-    alt="Minha Fathima and Mohammed Safvan"
-    className="h-full w-full object-cover"
-  />
-</div>
+        <div className="absolute inset-0 flex items-center justify-center px-[13%] py-[12%]">
+          <img
+            src={couple}
+            alt="Minha Fathima and Mohammed Safvan"
+            className="h-full w-full object-contain"
+          />
+        </div>
+      </div>
+
       {/* Names below the frame */}
       <div className="mt-5 text-center sm:mt-7">
         <h2 className="rise font-script text-5xl leading-tight text-rose sm:text-7xl">
