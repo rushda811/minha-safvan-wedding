@@ -540,12 +540,12 @@ function Index() {
     className="rise mb-3 h-16 w-16 object-contain sm:h-20 sm:w-20"
     style={{ animationDelay: ".4s" }}
   />
-                <h3 className="rise font-serif text-[10px] uppercase tracking-[0.25em] text-muted-foreground sm:text-[11px] sm:tracking-[0.35em]" style={{ animationDelay: ".6s" }}>Together with their families</h3>
+                <h3 className="rise font-serif text-[10px] uppercase tracking-[0.25em] sm:text-[11px] sm:tracking-[0.35em]" style={{ animationDelay: ".6s" }}>Together with their families</h3>
                 <h1 className="rise mt-4 font-script text-5xl leading-none text-rose sm:mt-5 sm:text-6xl" style={{ animationDelay: ".9s" }}>Minha</h1>
                 <span className="rise my-1 font-script text-3xl text-gold-text sm:text-4xl" style={{ animationDelay: "1.1s" }}>&</span>
                 <h1 className="rise font-script text-5xl leading-none text-rose sm:text-6xl" style={{ animationDelay: "1.3s" }}>Safvan</h1>
                 <div className="rise mt-5 h-px w-24 bg-gradient-to-r from-transparent via-gold to-transparent sm:mt-6" style={{ animationDelay: "1.5s" }} />
-                <h3 className="rise mt-4 font-serif text-base tracking-[0.12em] text-gold-text sm:text-lg sm:tracking-[0.2em]" style={{ animationDelay: "1.7s" }}>20 . December . 2026</h3>
+                <h2 className="rise mt-4 font-serif text-base tracking-[0.12em] text-gold-text sm:text-lg sm:tracking-[0.2em]" style={{ animationDelay: "1.7s" }}>19 . December . 2026</h2>
                 <button onClick={openInvite} className="rise btn-gold mt-7 rounded-full px-8 py-3 font-serif text-xs uppercase tracking-[0.25em] text-primary-foreground sm:mt-8 sm:text-sm sm:tracking-[0.3em]" style={{ animationDelay: "2s" }}>Open</button>
               </div>
             </div>
