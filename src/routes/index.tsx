@@ -521,6 +521,14 @@ function Index() {
               <img src={flower} alt="" className="sway pointer-events-none absolute -left-[10%] top-1/2 w-[30%] -translate-y-1/2"/>
               <img src={flower} alt="" className="sway-r pointer-events-none absolute -right-[10%] top-1/2 w-[30%] -translate-y-1/2" />
               <div className="relative flex h-full flex-col items-center justify-center px-6 text-center sm:px-16">
+                <div className="relative flex h-full flex-col items-center justify-center px-6 text-center sm:px-16">
+
+                  <img
+    src={bird}
+    alt="Decorative bird"
+    className="rise mb-3 h-16 w-16 object-contain sm:h-20 sm:w-20"
+    style={{ animationDelay: ".4s" }}
+  />
                 <h3 className="rise font-serif text-[10px] uppercase tracking-[0.25em] text-muted-foreground sm:text-[11px] sm:tracking-[0.35em]" style={{ animationDelay: ".6s" }}>Together with their families</h3>
                 <h1 className="rise mt-4 font-script text-5xl leading-none text-rose sm:mt-5 sm:text-6xl" style={{ animationDelay: ".9s" }}>Minha</h1>
                 <span className="rise my-1 font-script text-3xl text-gold-text sm:text-4xl" style={{ animationDelay: "1.1s" }}>&</span>
