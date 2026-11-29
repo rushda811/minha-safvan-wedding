@@ -272,18 +272,17 @@ function Ceremony() {
 we announce our wedding
           </p>
 
-          <h3 className="mt-5 font-script text-3xl leading-none text-rose sm:mt-6 sm:text-5xl">
-            Minha Fathima
-          </h3>
+<h3 className="mt-6 font-script text-4xl leading-tight text-rose sm:mt-6 sm:text-5xl md:text-6xl">
+  Minha Fathima
+</h3>
 
-          <p className="font-script text-2xl text-gold-text sm:text-3xl">
-            &
-          </p>
+<p className="font-script text-3xl leading-none text-gold-text sm:text-3xl md:text-4xl">
+  &amp;
+</p>
 
-          <h3 className="font-script text-3xl leading-none text-rose sm:text-5xl">
-            Mohammed Safvan
-          </h3>
-
+<h3 className="font-script text-4xl leading-tight text-rose sm:text-5xl md:text-6xl">
+  Mohammed Safvan
+</h3>
        
           {/* Ring image */}
           <img
@@ -293,6 +292,37 @@ we announce our wedding
           />
 
           <Divider />
+        </CreamCard>
+      </Reveal>
+    </section>
+  );
+}
+function BarakallahCard() {
+  return (
+    <section className="px-4 py-8 sm:py-10">
+      <Reveal>
+        <CreamCard>
+          {/* Bird in the center */}
+          <img
+            src={bird}
+            alt="Decorative bird"
+            className="mx-auto mb-5 h-16 w-16 object-contain sm:h-20 sm:w-20"
+          />
+
+          {/* Full Arabic blessing */}
+          <p
+            dir="rtl"
+            className="font-serif text-2xl leading-[2] text-gold-text sm:text-3xl"
+          >
+            بَارَكَ اللهُ لَكُمَا وَبَارَكَ عَلَيْكُمَا وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ
+          </p>
+
+          <Divider />
+
+          {/* English meaning */}
+          <p className="mx-auto max-w-sm font-serif text-base italic leading-relaxed text-muted-foreground sm:text-lg">
+            "May Allah bless you both, shower His blessings upon you, and unite you in goodness."
+          </p>
         </CreamCard>
       </Reveal>
     </section>
@@ -611,10 +641,11 @@ function Index() {
           </section>
         ) : (
           <div>
-            <Hero />
-            <Ceremony />
-            <Reception />
-            <Footer />
+         <Hero />
+<Ceremony />
+<BarakallahCard />
+<Reception />
+<Footer />
           </div>
         )}
       </div>
