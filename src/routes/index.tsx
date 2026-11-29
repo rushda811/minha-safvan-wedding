@@ -545,7 +545,7 @@ function Index() {
                 <span className="rise my-1 font-script text-3xl text-gold-text sm:text-4xl" style={{ animationDelay: "1.1s" }}>&</span>
                 <h1 className="rise font-script text-5xl leading-none text-rose sm:text-6xl" style={{ animationDelay: "1.3s" }}>Safvan</h1>
                 <div className="rise mt-5 h-px w-24 bg-gradient-to-r from-transparent via-gold to-transparent sm:mt-6" style={{ animationDelay: "1.5s" }} />
-                <p className="rise mt-4 font-serif text-base tracking-[0.12em] text-gold-text sm:text-lg sm:tracking-[0.2em]" style={{ animationDelay: "1.7s" }}>20 . December . 2026</p>
+                <h3 className="rise mt-4 font-serif text-base tracking-[0.12em] text-gold-text sm:text-lg sm:tracking-[0.2em]" style={{ animationDelay: "1.7s" }}>20 . December . 2026</h3>
                 <button onClick={openInvite} className="rise btn-gold mt-7 rounded-full px-8 py-3 font-serif text-xs uppercase tracking-[0.25em] text-primary-foreground sm:mt-8 sm:text-sm sm:tracking-[0.3em]" style={{ animationDelay: "2s" }}>Open</button>
               </div>
             </div>
