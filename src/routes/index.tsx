@@ -4,14 +4,7 @@ import { CalendarPlus, ChevronLeft, ChevronRight, MapPin, Pause, Play } from "lu
 import tile from "@/assets/floral-tile.webp";
 import flower from "@/assets/flower.webp";
 import frame from "@/assets/hero-frame.webp";
-import bell from "@/assets/bell.webp";
-import bird from "@/assets/bird.webp";
-import ring from "@/assets/ring.webp";
 import music from "@/assets/wedding_music.mp3.asset.json";
-import gTable from "@/assets/gallery_table.jpg";
-import gBouquet from "@/assets/gallery_bouquet.jpg";
-import gKosha from "@/assets/gallery_kosha.jpg";
-import gCoffee from "@/assets/gallery_coffee.jpg";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -416,9 +409,7 @@ function Index() {
           <div>
             <Hero />
             <Ceremony />
-            <Gallery />
             <Reception />
-            <Schedule />
             <Wishes />
             <Footer />
           </div>
