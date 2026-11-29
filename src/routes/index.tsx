@@ -382,16 +382,17 @@ function Footer() {
   return (
     <footer className="px-4 pb-28 pt-8 text-center">
       <Reveal>
-        <div className="relative mx-auto w-full max-w-[430px] px-6 py-8">
+        <div className="relative mx-auto w-full max-w-[430px] rounded-2xl border border-gold/30 bg-[#f8efe4]/90 px-6 py-8 shadow-lg backdrop-blur-sm">
+
           <div className="mx-auto h-px w-48 rule-gold sm:w-72" />
 
-          <div className="mt-10 flex flex-col items-center text-center">
-            <span className="font-serif text-xs font-bold uppercase tracking-[0.28em] text-gold-deep sm:text-sm">
+          <div className="mt-8 flex flex-col items-center text-center">
+            <span className="font-serif text-xs font-bold uppercase tracking-[0.28em] text-[#76532f] sm:text-sm">
               Crafted by
             </span>
 
             <span
-              className="mt-3 font-script text-5xl leading-[1.15] text-gold sm:text-6xl"
+              className="mt-3 font-script text-5xl leading-[1.15] text-[#956b35] sm:text-6xl"
               style={{
                 animation: "gold-sheen 9s ease-in-out infinite",
               }}
@@ -399,7 +400,7 @@ function Footer() {
               Aurelle Vows
             </span>
 
-            <span className="mt-3 font-serif text-xs font-semibold uppercase tracking-[0.2em] text-ink/80 sm:text-sm">
+            <span className="mt-3 font-serif text-xs font-semibold uppercase tracking-[0.2em] text-[#594735] sm:text-sm">
               Bespoke Wedding Invitations
             </span>
           </div>
@@ -410,7 +411,6 @@ function Footer() {
     </footer>
   );
 }
-
 
 /* ---------- page ---------- */
 function Index() {
