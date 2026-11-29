@@ -325,9 +325,7 @@ function Reception() {
         <CreamCard>
           <Label>Reception Info</Label>
           <p className="mt-4 font-script text-2xl text-rose sm:text-3xl">The reception will take place at:</p>
-          <DateBlock time="18:00" />
-          <div className="mt-6 flex justify-center gap-6 font-serif text-sm text-muted-foreground sm:gap-10">
-      
+          <DateBlock time="18:00" />      
           <Divider />
           <p className="foil-text font-script text-3xl leading-none sm:text-4xl">Countdown</p>
           <div className="mt-4 grid grid-cols-4 gap-2">
