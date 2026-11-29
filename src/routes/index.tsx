@@ -473,8 +473,8 @@ function Reception() {
     <section className="px-4 py-14 sm:py-16">
       <Reveal>
         <CreamCard>
-                    <p className="mt-4 font-script text-2xl text-rose sm:text-3xl">Wedding Info</p>
-  
+                     <p className="mt-4 font-script text-2xl text-rose sm:text-3xl">Wedding Info</p>
+
 <div className="mt-6 text-center">
   <p className="font-serif text-lg font-semibold uppercase tracking-[0.18em] text-gold-text sm:text-xl">
     Saturday
@@ -490,7 +490,7 @@ function Reception() {
         Nikkah Ceremony
       </p>
       <p className="mt-2 font-serif text-xl font-semibold text-gold-text sm:text-2xl">
-        9:00 AM – 10:00 AM
+        10:00 AM – 11:00 AM
       </p>
     </div>
 
