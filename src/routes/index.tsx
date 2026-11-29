@@ -151,12 +151,6 @@ function Ceremony() {
   );
 }
 
-const PHOTOS = [
-  { src: gKosha, cap: "The Kosha" },
-  { src: gBouquet, cap: "Her Bouquet" },
-  { src: gTable, cap: "The Reception Table" },
-  { src: gCoffee, cap: "Dates & Arabic Coffee" },
-];
 
 function useCountdown() {
   const [now, setNow] = useState<number | null>(null);
@@ -234,15 +228,6 @@ function Reception() {
   );
 }
 
-const SCHEDULE = [
-  ["17:00", "Guests welcomed with dates and Arabic coffee", bell],
-  ["18:00", "Katb al-kitab", ring],
-  ["19:00", "Zaffa procession", bird],
-  ["19:30", "The couple take the kosha", flower],
-  ["20:30", "Walima dinner", bell],
-  ["22:00", "Dabke and dancing", bird],
-  ["23:30", "Sweets and farewell", ring],
-] as const;
 
 
 type Wish = { id: string; name: string; message: string; created_at: string };
