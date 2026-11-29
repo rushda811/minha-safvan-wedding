@@ -298,51 +298,53 @@ we announce our wedding
     </section>
   );
 }
+
 function BarakallahCard() {
   return (
     <section className="px-4 py-8 sm:py-10">
       <Reveal>
         <CreamCard flowers={false}>
-          {/* Left bell */}
-          <img
-            src={bell}
-            alt=""
-            className="pointer-events-none absolute left-2 top-1/2 w-12 -translate-y-1/2 object-contain sm:left-4 sm:w-16"
-          />
+          {/* Bell decorations on both sides */}
+          <div className="pointer-events-none absolute inset-0 flex items-center justify-between px-2 sm:px-4">
+            <img
+              src={bell}
+              alt=""
+              className="w-12 object-contain sm:w-16"
+            />
+            <img
+              src={bell}
+              alt=""
+              className="w-12 scale-x-[-1] object-contain sm:w-16"
+            />
+          </div>
 
-          {/* Right bell */}
-          <img
-            src={bell}
-            alt=""
-            className="pointer-events-none absolute right-2 top-1/2 w-12 -translate-y-1/2 scale-x-[-1] object-contain sm:right-4 sm:w-16"
-          />
+          {/* Quote content */}
+          <div className="relative z-10 mx-auto max-w-[340px] px-5 sm:px-8">
+            <img
+              src={bird}
+              alt="Decorative bird"
+              className="mx-auto mb-5 h-16 w-16 object-contain sm:h-20 sm:w-20"
+            />
 
-          {/* Bird in the center */}
-          <img
-            src={bird}
-            alt="Decorative bird"
-            className="mx-auto mb-5 h-16 w-16 object-contain sm:h-20 sm:w-20"
-          />
+            <p
+              dir="rtl"
+              className="font-serif text-xl leading-[2] text-gold-text sm:text-2xl"
+            >
+              بَارَكَ اللهُ لَكُمَا وَبَارَكَ عَلَيْكُمَا وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ
+            </p>
 
-          {/* Arabic blessing */}
-          <p
-            dir="rtl"
-            className="font-serif text-2xl leading-[2] text-gold-text sm:text-3xl"
-          >
-            بَارَكَ اللهُ لَكُمَا وَبَارَكَ عَلَيْكُمَا وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ
-          </p>
+            <Divider />
 
-          <Divider />
-
-          {/* English meaning */}
-          <p className="mx-auto max-w-sm font-serif text-base italic leading-relaxed text-muted-foreground sm:text-lg">
-            "May Allah bless you both, shower His blessings upon you, and unite you in goodness."
-          </p>
+            <p className="font-serif text-sm italic leading-relaxed text-muted-foreground sm:text-base">
+              "May Allah bless you both, shower His blessings upon you, and unite you in goodness."
+            </p>
+          </div>
         </CreamCard>
       </Reveal>
     </section>
   );
 }
+
 function useCountdown() {
   const [now, setNow] = useState<number | null>(null);
 
