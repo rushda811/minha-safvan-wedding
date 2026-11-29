@@ -3,7 +3,7 @@ import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { CalendarPlus, ChevronLeft, ChevronRight, MapPin, Pause, Play } from "lucide-react";
 import tile from "@/assets/floral-tile.webp";
 import flower from "@/assets/flower.webp";
-import music from "@/assets/wedding_music.mp3";
+import music from "@/assets/wedding-music.mp3";
 import ring from "@/assets/ring.webp";
 import couple from "@/assets/couple.png";
 import bird from "@/assets/bird.webp";
