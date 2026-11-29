@@ -522,7 +522,6 @@ function Index() {
               <div className="absolute inset-3.5 rounded-sm border border-gold/25" />
               <img src={flower} alt="" className="sway pointer-events-none absolute -left-[10%] top-1/2 w-[30%] -translate-y-1/2"/>
               <img src={flower} alt="" className="sway-r pointer-events-none absolute -right-[10%] top-1/2 w-[30%] -translate-y-1/2" />
-              <div className="relative flex h-full flex-col items-center justify-center px-6 text-center sm:px-16">
                 <div className="relative flex h-full flex-col items-center justify-center px-6 text-center sm:px-16">
 
                   <img
