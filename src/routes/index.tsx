@@ -334,12 +334,7 @@ function Blessing() {
   return (
     <section className="px-4 py-10 sm:py-14">
       <Reveal>
-                         <img
-    src={bird}
-    alt="Decorative bird"
-    className="rise mb-3 h-16 w-16 object-contain sm:h-20 sm:w-20"
-    style={{ animationDelay: ".4s" }}
-  />
+      
 <CreamCard flowers="bell">
             <p
             dir="rtl"
@@ -357,9 +352,7 @@ function Blessing() {
             goodness, love and mercy.
           </p>
 
-          <p className="mt-6 font-serif text-xs font-semibold uppercase tracking-[0.3em] text-gold-text">
-            Aameen
-          </p>
+        
         </CreamCard>
       </Reveal>
     </section>
@@ -480,9 +473,12 @@ function Reception() {
     <section className="px-4 py-14 sm:py-16">
       <Reveal>
         <CreamCard>
-                    <p className="mt-4 font-script text-2xl text-rose sm:text-3xl">Reception Info</p>
-          <DateBlock time="18:00" />      
-          <Divider />
+                    <p className="mt-4 font-script text-2xl text-rose sm:text-3xl">Wedding Info</p>
+<DateBlock time="Nikkah: 9:00 AM – 10:00 AM" />
+
+<Divider />
+
+<DateBlock time="Wedding: 11:00 AM" />          <Divider />
           <p className="foil-text font-script text-3xl leading-none sm:text-4xl">Countdown</p>
           <div className="mt-4 grid grid-cols-4 gap-2">
             {units.map(([l, v]) => (
