@@ -83,7 +83,7 @@ function DateBlock({ time }: { time: string }) {
     <div className="mt-4 flex items-center justify-center gap-3 font-serif text-gold-text sm:gap-4">
       <div className="text-right text-[10px] uppercase leading-5 tracking-[0.2em] sm:text-xs">
         <div>At {time}</div>
-        <div>Sunday</div>
+        <div>Saturday</div>
       </div>
 
       <div className="border-x border-gold/50 px-3 font-script text-5xl leading-none text-rose sm:px-4 sm:text-6xl">
@@ -345,8 +345,15 @@ function Reception() {
     allowFullScreen
   />
 </div>
-          <a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(VENUE)}`} target="_blank" rel="noreferrer" className="btn-gold mt-5 inline-flex items-center gap-2 rounded-full px-6 py-2.5 font-serif text-[10px] uppercase tracking-[0.2em] text-primary-foreground sm:text-xs sm:tracking-[0.25em]"><MapPin className="h-4 w-4" />Get Directions</a>
-          <Divider />
+<a
+  href="https://maps.app.goo.gl/ghQ17m9Xe5r4VPB89"
+  target="_blank"
+  rel="noreferrer"
+  className="btn-gold mt-5 inline-flex items-center gap-2 rounded-full px-6 py-2.5 font-serif text-[10px] uppercase tracking-[0.2em] text-primary-foreground sm:text-xs sm:tracking-[0.25em]"
+>
+  <MapPin className="h-4 w-4" />
+  Get Directions
+</a>          <Divider />
         </CreamCard>
       </Reveal>
     </section>
