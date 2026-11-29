@@ -80,19 +80,30 @@ function SectionTitle({ kicker, title, sub }: { kicker: string; title: string; s
 
 function DateBlock({ time }: { time: string }) {
   return (
-    <div className="mt-4 flex items-center justify-center gap-3 font-serif text-gold-text sm:gap-4">
-      <div className="text-right text-[10px] uppercase leading-5 tracking-[0.2em] sm:text-xs">
-        <div>At {time}</div>
-        <div>Saturday</div>
+    <div className="mt-6 flex items-center justify-center gap-4 font-serif text-gold-text sm:mt-8 sm:gap-6">
+      {/* Time and weekday */}
+      <div className="text-right uppercase tracking-[0.15em]">
+        <div className="text-lg font-semibold sm:text-xl">
+          At {time}
+        </div>
+        <div className="mt-1 text-sm sm:text-base">
+          Saturday
+        </div>
       </div>
 
-      <div className="border-x border-gold/50 px-3 font-script text-5xl leading-none text-rose sm:px-4 sm:text-6xl">
-        20
+      {/* Day */}
+      <div className="border-x border-gold/50 px-4 font-script text-7xl leading-none text-rose sm:px-6 sm:text-8xl">
+        19
       </div>
 
-      <div className="text-left text-[10px] uppercase leading-5 tracking-[0.2em] sm:text-xs">
-        <div>December</div>
-        <div>2026</div>
+      {/* Month and year */}
+      <div className="text-left uppercase tracking-[0.15em]">
+        <div className="text-lg font-semibold sm:text-xl">
+          December
+        </div>
+        <div className="mt-1 text-sm sm:text-base">
+          2026
+        </div>
       </div>
     </div>
   );
@@ -175,26 +186,25 @@ function Ceremony() {
             </div>
           </div>
 
-          {/* Islamic quote */}
-          <div className="mx-auto mt-8 max-w-sm">
-            <p
-              className="font-serif text-lg leading-relaxed text-gold-text sm:text-xl"
-              dir="rtl"
-            >
-              وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ
-              أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا
-            </p>
+        {/* Islamic quote */}
+<div className="mx-auto mt-10 max-w-lg px-2 sm:mt-12">
+  <p
+    className="font-serif text-2xl leading-[2] text-gold-text sm:text-3xl sm:leading-[2.1]"
+    dir="rtl"
+  >
+    وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ
+    أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا
+  </p>
 
-            <p className="mt-3 font-serif text-xs italic leading-relaxed text-muted-foreground sm:text-sm">
-              “And among His signs is that He created for you spouses
-              from among yourselves so that you may find comfort in them.”
-            </p>
+  <p className="mt-5 font-serif text-base italic leading-relaxed text-muted-foreground sm:text-lg">
+    “And among His signs is that He created for you spouses
+    from among yourselves so that you may find comfort in them.”
+  </p>
 
-            <p className="mt-2 text-xs tracking-widest text-gold-text">
-              SURAH AR-RUM · 30:21
-            </p>
-          </div>
-
+  <p className="mt-4 text-sm font-semibold tracking-[0.2em] text-gold-text sm:text-base">
+    SURAH AR-RUM · 30:21
+  </p>
+</div>
           <Divider />
 
           <p className="mt-6 font-script text-2xl leading-snug text-gold-text sm:mt-8 sm:text-3xl">
@@ -314,8 +324,8 @@ function Reception() {
     <section className="px-4 py-14 sm:py-16">
       <Reveal>
         <CreamCard>
-          <Label>Reception Info</Label>
-          <p className="mt-4 font-script text-2xl text-rose sm:text-3xl">The reception will take place at:</p>
+                    <p className="mt-4 font-script text-2xl text-rose sm:text-3xl">Reception Info</p>
+          <Label>The reception will take place at:</Label>
           <DateBlock time="18:00" />      
           <Divider />
           <p className="foil-text font-script text-3xl leading-none sm:text-4xl">Countdown</p>
