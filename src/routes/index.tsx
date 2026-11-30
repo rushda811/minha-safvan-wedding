@@ -281,22 +281,20 @@ function Ceremony() {
   With hearts full of happiness
   we announce our wedding
 </p>
-
-<h3 className="mt-6 font-script text-4xl leading-tight text-rose sm:mt-6 sm:text-5xl md:text-6xl">
+<h3 className="mt-6 font-script text-4xl leading-tight text-rose sm:text-5xl md:text-6xl">
   Minha Fathima
 </h3>
-<div className="mt-5 grid grid-cols-2 gap-4 font-serif">
-  <div>
-    <p className="text-xs uppercase tracking-[0.2em] text-gold-text">
-      Daughter of
-    </p>
-    <p className="mt-2 text-sm leading-relaxed text-muted-foreground sm:text-base">
-      Mujeeb & Riyasa
-    </p>
-  </div>
 
+<div className="mt-2 font-serif">
+  <p className="text-xs uppercase tracking-[0.2em] text-gold-text">
+    Daughter of
+  </p>
+  <p className="mt-1 text-sm text-muted-foreground sm:text-base">
+    Mujeeb & Riyasa
+  </p>
+</div>
 
-<p className="font-script text-3xl leading-none text-gold-text sm:text-3xl md:text-4xl">
+<p className="my-3 font-script text-3xl leading-none text-gold-text sm:text-4xl">
   &amp;
 </p>
 
@@ -304,16 +302,14 @@ function Ceremony() {
   Mohammed Safvan
 </h3>
 
-  <div>
-    <p className="text-xs uppercase tracking-[0.2em] text-gold-text">
-      Son of
-    </p>
-    <p className="mt-2 text-sm leading-relaxed text-muted-foreground sm:text-base">
-      Moosakutty & Ummu Salma
-    </p>
-  </div>
+<div className="mt-2 font-serif">
+  <p className="text-xs uppercase tracking-[0.2em] text-gold-text">
+    Son of
+  </p>
+  <p className="mt-1 text-sm text-muted-foreground sm:text-base">
+    Moosakutty & Ummu Salma
+  </p>
 </div>
-       
           {/* Ring image */}
           <img
             src={ring}
