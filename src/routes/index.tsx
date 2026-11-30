@@ -259,23 +259,6 @@ function Ceremony() {
                     <p className="mt-4 font-script text-2xl text-rose sm:text-3xl">Ceremony Info</p>
 
           {/* Parents */}
-          <div className="mt-7 grid grid-cols-2 gap-4 font-serif text-sm text-muted-foreground sm:mt-8 sm:gap-6 sm:text-base">
-            <div>
-              <p className="mb-2 text-base font-semibold text-gold-text sm:text-lg">
-                Mr. & Mrs.
-              </p>
-              <p className="text-base sm:text-lg">Mujeeb</p>
-              <p className="text-base sm:text-lg">Riyasa</p>
-            </div>
-
-            <div>
-              <p className="mb-2 text-base font-semibold text-gold-text sm:text-lg">
-                Mr. & Mrs.
-              </p>
-              <p className="text-base sm:text-lg">Moosakutty</p>
-              <p className="text-base sm:text-lg">Ummu Salma</p>
-            </div>
-          </div>
 
         {/* Islamic quote */}
 <div className="mx-auto mt-10 max-w-lg px-2 sm:mt-12">
@@ -291,21 +274,27 @@ function Ceremony() {
     “And among His signs is that He created for you spouses
     from among yourselves so that you may find comfort in them.”
   </p>
-
-  <p className="mt-4 text-sm font-semibold tracking-[0.2em] text-gold-text sm:text-base">
-    SURAH AR-RUM · 30:21
-  </p>
 </div>
           <Divider />
 
-          <p className="mt-6 font-script text-2xl leading-snug text-gold-text sm:mt-8 sm:text-3xl">
-            With hearts full of happiness
-we announce our wedding
-          </p>
+<p className="mt-6 font-script text-2xl leading-snug text-gold-text sm:mt-8 sm:text-3xl">
+  With hearts full of happiness
+  we announce our wedding
+</p>
 
 <h3 className="mt-6 font-script text-4xl leading-tight text-rose sm:mt-6 sm:text-5xl md:text-6xl">
   Minha Fathima
 </h3>
+<div className="mt-5 grid grid-cols-2 gap-4 font-serif">
+  <div>
+    <p className="text-xs uppercase tracking-[0.2em] text-gold-text">
+      Daughter of
+    </p>
+    <p className="mt-2 text-sm leading-relaxed text-muted-foreground sm:text-base">
+      Mujeeb & Riyasa
+    </p>
+  </div>
+
 
 <p className="font-script text-3xl leading-none text-gold-text sm:text-3xl md:text-4xl">
   &amp;
@@ -314,6 +303,16 @@ we announce our wedding
 <h3 className="font-script text-4xl leading-tight text-rose sm:text-5xl md:text-6xl">
   Mohammed Safvan
 </h3>
+
+  <div>
+    <p className="text-xs uppercase tracking-[0.2em] text-gold-text">
+      Son of
+    </p>
+    <p className="mt-2 text-sm leading-relaxed text-muted-foreground sm:text-base">
+      Moosakutty & Ummu Salma
+    </p>
+  </div>
+</div>
        
           {/* Ring image */}
           <img
