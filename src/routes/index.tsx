@@ -476,7 +476,7 @@ function Reception() {
 </p>
 
   <p className="mt-1 font-script text-4xl text-rose sm:text-5xl">
-    12 . December . 2026
+    19 . December . 2026
   </p>
 
   <div className="mt-6 space-y-5">
