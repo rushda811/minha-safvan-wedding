@@ -512,7 +512,7 @@ function Reception() {
           </div>
           <MiniCalendar />
           <Divider />
-                    <p className="mt-4 font-script text-2xl text-rose sm:text-3xl">Wedding Reception Venue
+                    <p className="mt-4 font-script text-2xl text-rose sm:text-3xl">Wedding Venue
 
 </p>
           <p className="mt-3 font-script text-3xl leading-none text-rose sm:text-4xl">Anaswara Auditorium, Kottakal</p>
