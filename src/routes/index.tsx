@@ -289,7 +289,7 @@ function Ceremony() {
   <p className="text-m uppercase tracking-[0.2em] text-gold-text">
     Daughter of
   </p>
-  <p className="mt-1 text-m text-muted-foreground sm:text-base">
+  <p className="mt-1 text-m sm:text-base">
     Mujeeb & Riyasa
   </p>
 </div>
@@ -306,7 +306,7 @@ function Ceremony() {
   <p className="text-m uppercase tracking-[0.2em] text-gold-text">
     Son of
   </p>
-  <p className="mt-1 text-m text-muted-foreground sm:text-base">
+  <p className="mt-1 text-m  sm:text-base">
     Moosakutty & Ummu Salma
   </p>
 </div>
